@@ -150,5 +150,3 @@ Which looks like below on Home page -
    *  When viewport=0x0, ads sized 300x250 will be displayed.
   
 5. Save the file after updating. 
-## Best Practices
-We have followed all the best practices mentioned in [here](https://developers.google.com/publisher-tag/guides/ad-best-practices)
