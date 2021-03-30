@@ -97,4 +97,13 @@ Which looks like below on Home page -
 
 <img width="374" alt="Screenshot 2021-03-30 at 1 54 40 PM" src="https://user-images.githubusercontent.com/18402707/112957866-7e311a80-915f-11eb-90b9-a464023e37d0.png">
 
+  The above ad slot will display different sized ads depending on the size of the 
+  browser viewport at page load time.
+   *  When viewport is 728x0, ads sized 728x90 may be displayed.
+   *  When viewport=0x0, ads sized 320x50 may be displayed.
+  
 5. Save the file after updating. 
+
+
+## Best Practices
+We have followed all the best practices mentioned in [here](https://developers.google.com/publisher-tag/guides/ad-best-practices)
