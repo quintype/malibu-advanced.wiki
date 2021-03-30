@@ -5,7 +5,8 @@ There is a toggle for enabling ads in BlackKnight.
 1. Open BlackKnight. 
 2. Click on the config files and check for `ads.yml` file.
 3. Search for `enable_ads` key in that file. If key is not present, add it. 
-4. And make the value to `true`.
+4. Make the value to `true`.
+5. And save the file.
 
 Done. Ads are enabled on your site. 
 
@@ -20,6 +21,28 @@ We have provided a toggle to load the ads `Asynchronously` or `Synchronously`. Y
 1. Open BlackKnight. 
 2. Click on the config files and check for `ads.yml` file.
 3. Search for `load_ads_synchronously` key in that file. If key is not present, add it. 
-4. If you prefer to load your ads synchronously, make the value to `true` orelse `false`. 
+4. If you prefer to load your ads synchronously, make the value to `true` orelse `false`.
+5. And save the file.
+
+Done. 
+
+## Lazy Loading
+Lazy loading enables pages to load faster, reduces resource consumption and contention, and improves view-ability rate by pausing the requesting and rendering of ads until they approach the user's viewport.
+
+### Sample code : 
+```
+        googletag.pubads().enableLazyLoad({
+          fetchMarginPercent: 500, ( Fetch slots within 5 viewports )
+          renderMarginPercent: 200, ( Render slots within 2 viewports )
+          mobileScaling: 2.0 ( Double the above values on mobile, where viewports are smaller and users tend to scroll faster )
+        });
+```
+The values for the above parameters `fetchMarginPercent`, `renderMarginPercent` and `mobileScaling` can be changed. By default, the values are `0`. 
+### Steps to change/add the parameter values: 
+1. Open BlackKnight. 
+2. Click on the config files and check for `ads.yml` file.
+3. Search for the parameters in that file. If not available, add them. 
+4. Add you preferred values to the parameters.
+5. And save the file. 
 
 Done. 
