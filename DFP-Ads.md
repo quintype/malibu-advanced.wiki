@@ -1,4 +1,4 @@
-We decided to integrate Ads in our app using React Native, which would maintain the same performance with and without them. 
+We decided to integrate Ads in our app using Vanilla JavaScript.
 ## How to Enable ?
 There is a toggle for enabling ads in BlackKnight. 
 ### Steps to enable the toggle: 
