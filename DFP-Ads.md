@@ -93,7 +93,7 @@ Which looks like below on Home page -
 1. Open BlackKnight. 
 2. Click on the config files and check for `ads.yml` file.
 3. Search for `top-ad` in that file. If not available, add it. 
-4. Add `adUnit`, `sizes` and `viewPortSizeMapping` parameters inside it and preferred values to the parameters.
+4. Add `adUnit`, `sizes` and `viewPortSizeMapping` parameters inside it and preferred values to the parameters as shown below.
 
 <img width="374" alt="Screenshot 2021-03-30 at 1 54 40 PM" src="https://user-images.githubusercontent.com/18402707/112957866-7e311a80-915f-11eb-90b9-a464023e37d0.png">
 
@@ -104,6 +104,50 @@ Which looks like below on Home page -
   
 5. Save the file after updating. 
 
+## Listing Page Ads
+1. These Ads will be displayed after each collection on all listing pages. 
 
+<img width="674" alt="Screenshot 2021-03-30 at 4 42 37 PM" src="https://user-images.githubusercontent.com/18402707/112980033-fa832800-9176-11eb-9f40-39a30d8c767b.png">
+
+2. The ad unit name should be added in the BlackKnight config.
+3. The size of the ad unit and viewport size mapping values also should be added in BlackKnight config. 
+
+### Steps to add the values : 
+1. Open BlackKnight. 
+2. Click on the config files and check for `ads.yml` file.
+3. Search for `listing-page-ads` in that file. If not available, add it. 
+4. Add `adUnit`, `sizes` and `viewPortSizeMapping` parameters inside it and preferred values to the parameters as shown below.
+
+<img width="422" alt="Screenshot 2021-03-30 at 4 45 56 PM" src="https://user-images.githubusercontent.com/18402707/112980371-6cf40800-9177-11eb-8654-159be7602526.png">
+
+  The above ad slot will display different sized ads depending on the size of the 
+  browser viewport at page load time.
+   *  When viewport is 728x0, ads sized 728x90 may be displayed.
+   *  When viewport=0x0, ads sized 300x250 may be displayed.
+  
+5. Save the file after updating. 
+
+## Story Page Ads
+1. These Ads will be displayed after each card in a story.
+
+<img width="540" alt="Screenshot 2021-03-30 at 4 50 47 PM" src="https://user-images.githubusercontent.com/18402707/112980923-2226c000-9178-11eb-95e7-df498ba8ec40.png">
+
+2. The ad unit name should be added in the BlackKnight config.
+3. The size of the ad unit and viewport size mapping values also should be added in BlackKnight config. 
+
+### Steps to add the values : 
+1. Open BlackKnight. 
+2. Click on the config files and check for `ads.yml` file.
+3. Search for `story-page-ads` in that file. If not available, add it. 
+4. Add `adUnit`, `sizes` and `viewPortSizeMapping` parameters inside it and preferred values to the parameters as shown below.
+
+<img width="426" alt="Screenshot 2021-03-30 at 4 52 01 PM" src="https://user-images.githubusercontent.com/18402707/112981051-471b3300-9178-11eb-90d8-51fcef47db6a.png">
+
+  The above ad slot will display different sized ads depending on the size of the 
+  browser viewport at page load time.
+   *  When viewport is 728x0, ads sized 728x90 may be displayed.
+   *  When viewport=0x0, ads sized 300x250 may be displayed.
+  
+5. Save the file after updating. 
 ## Best Practices
 We have followed all the best practices mentioned in [here](https://developers.google.com/publisher-tag/guides/ad-best-practices)
