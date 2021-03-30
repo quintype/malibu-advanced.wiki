@@ -38,11 +38,12 @@ Lazy loading enables pages to load faster, reduces resource consumption and cont
         });
 ```
 The values for the above parameters `fetchMarginPercent`, `renderMarginPercent` and `mobileScaling` can be changed. By default, the values are `0`. 
+There is a toggle for lazy loading ads. If you prefer to enable this feature, follow the below steps. 
 ### Steps to change/add the parameter values: 
 1. Open BlackKnight. 
 2. Click on the config files and check for `ads.yml` file.
-3. Search for the parameters in that file. If not available, add them. 
-4. Add you preferred values to the parameters.
+3. Search for `enable_lazy_load_ads` and the parameters in that file. If not available, add them. 
+4. Make this `enable_lazy_load_ads` key's value to `true` and add preferred values to the parameters.
 5. And save the file. 
-
+ 
 Done. 
