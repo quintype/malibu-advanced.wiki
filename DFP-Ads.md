@@ -47,3 +47,54 @@ There is a toggle for lazy loading ads. If you prefer to enable this feature, fo
 5. And save the file. 
  
 Done. 
+
+## How to create Ads on Ad manager ?
+
+### Terms
+
+**Network** - Company representing multiple advertisers and agencies.
+
+**Advertiser** - Advertising organisation purchasing your site inventory.
+
+**Ad serving** - The process by which DFP chooses the best ads to serve to an ad request, and then returns the corresponding creative code
+
+**Ad tag** - HTML tags or JavaScript code generated and then included in the webpage or app source where the ads should be displayed.
+
+**Ad unit** - Discrete spaces on your site for ads. You can define an ad unit on your site with a name, description, and dimensions.
+
+**Company** - An advertiser, agency, or organisation that buys ad space and supplies the creatives for line items. Each order is associated with a company, and you can invite company contacts to view reports about their campaigns.
+
+**Creative** - A code snippet, file or link that generates an ad. (The terms creative and ad may be used interchangeably.) DFP supports a variety of creative types, including Third party, Image, DoubleClick tag, and DoubleClick Rich Media.
+
+**Creative assignment** - Type of assignment used to specify characteristics of how the creative is served, such as the click-through URL, the position of the creative in a sequential rotation, and so on.
+
+**Creative association** - The assignment of one or more creatives to a line item.
+
+**Creative rotation** - The technique by which multiple creatives assigned to a line item are displayed, either evenly, weighted, sequential, or optimised.
+
+**Line item** - An advertiser's commitment to purchase a specific number of ad impressions (CPM), user clicks (CPC), or time (CPD), on certain dates at a specified price. A line item specifies where an advertiser's ads will appear, and may specify when an ad may be shown. 
+
+**Order/Campaigns** - An agreement between an interactive advertising seller and a buyer that specifies the details of an advertising campaign. Orders contain one or more line items.
+
+Explain about creating creatives, line items, ad units etc. (Sanjeev fill this up with screenshots)
+
+After creating the Ads in Ad manager, you need to specify the slots and sizes for your ads to show up on pages in the frontend. 
+
+## Top Ad 
+1. This ad shows up at the top of every page. 
+Which looks like below on Home page - 
+
+<img width="1200" alt="Screenshot 2021-03-30 at 1 46 25 PM" src="https://user-images.githubusercontent.com/18402707/112956814-77ee6e80-915e-11eb-8f79-81eccdf8f639.png">
+
+2. The ad unit name should be added in the BlackKnight config.
+3. The size of the ad unit and viewport size mapping values also should be added in BlackKnight config. 
+
+### Steps to add the values : 
+1. Open BlackKnight. 
+2. Click on the config files and check for `ads.yml` file.
+3. Search for `top-ad` in that file. If not available, add it. 
+4. Add `adUnit`, `sizes` and `viewPortSizeMapping` parameters inside it and preferred values to the parameters.
+
+<img width="374" alt="Screenshot 2021-03-30 at 1 54 40 PM" src="https://user-images.githubusercontent.com/18402707/112957866-7e311a80-915f-11eb-90b9-a464023e37d0.png">
+
+5. Save the file after updating. 
