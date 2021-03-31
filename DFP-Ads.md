@@ -55,6 +55,14 @@ slots:
       - viewport: [0, 0]
         sizes: [[300, 250]]
 ```
+## Slots 
+
+This object contains ad units with respective sizes.
+
+In the above sample config,
+ * `top_ad` is the key required to get the ad config related to top ad. 
+ *  `sizes` key is the inventory's respective sizes.
+ *  `view_port_size_mapping` key is used to map the ad unit based on viewport. In the above sample config of `top_ad`, ad unit of size 728x90 is served on viewport above 728 pixels and ad unit of size 320x50 is served on viewport between 0 pixels to 728.
 
 ## Loading Ads Asynchronously or Synchronously
 
@@ -124,41 +132,22 @@ In the above sample code, the mapping specifies:
 * When 1024x768 > viewport >= 640x480, ads sized 300x250 may serve.
 * When viewport < 640x480, no ads will serve.
 
-## Slots 
+## Ad Units
 
-This object contains ad units with respective sizes.
-
-```
-slots:
-  top_ad:
-    ad_unit: "/<-dfp network id->/<-inventory name->"
-    sizes: [[728, 90], [320, 50]]
-    view_port_size_mapping:
-      - viewport: [728, 0]
-        sizes: [[728, 90]]
-      - viewport: [0, 0]
-        sizes: [[320, 50]]
-
-```
-In the above sample config,
- * `top_ad` is the key required to get the ad config related to top ad. 
- *  `sizes` key is the inventory's respective sizes.
- *  `view_port_size_mapping` key is used to map the ad unit based on viewport. In the above sample config of `top_ad`, ad unit of size 728x90 is served on viewport above 728 pixels and ad unit of size 320x50 is served on viewport between 0 pixels to 728.
-
-## Top Ad ( top_ad )
+### Top Ad ( top_ad )
 1. This ad shows up at the top of every page. 
 Which looks like below on Home page - 
 
 <img width="1200" alt="Screenshot 2021-03-30 at 1 46 25 PM" src="https://user-images.githubusercontent.com/18402707/112956814-77ee6e80-915e-11eb-8f79-81eccdf8f639.png">
 
   
-## Listing Page Ads ( listing_page_ads )
+### Listing Page Ads ( listing_page_ads )
 1. These Ads will be displayed after each collection on all listing pages. 
 
 <img width="674" alt="Screenshot 2021-03-30 at 4 42 37 PM" src="https://user-images.githubusercontent.com/18402707/112980033-fa832800-9176-11eb-9f40-39a30d8c767b.png">
 
 
-## Story Page Ads ( story_page_ads )
+### Story Page Ads ( story_page_ads )
 1. These Ads will be displayed after first card in a story.
 
 <img width="765" alt="Screenshot 2021-03-31 at 12 21 39 PM" src="https://user-images.githubusercontent.com/18402707/113102463-b39b3e00-921b-11eb-8904-d1beab61b41d.png">
