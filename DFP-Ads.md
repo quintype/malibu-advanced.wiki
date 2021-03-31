@@ -74,6 +74,7 @@ Will be loading the script related to ads on the initial page render and this wi
 
 
 ## Lazy Loading
+
 Lazy loading enables pages to load faster, reduces resource consumption and contention, and improves view-ability rate by pausing the requesting and rendering of ads until they approach the user's viewport.
 
 ### Sample code -
@@ -135,6 +136,7 @@ In the above sample code, the mapping specifies:
 ## Ad Units
 
 ### Top Ad ( top_ad )
+
 1. This ad shows up at the top of every page. 
 Which looks like below on Home page - 
 
@@ -142,12 +144,14 @@ Which looks like below on Home page -
 
   
 ### Listing Page Ads ( listing_page_ads )
+
 1. These Ads will be displayed after each collection on all listing pages. 
 
 <img width="674" alt="Screenshot 2021-03-30 at 4 42 37 PM" src="https://user-images.githubusercontent.com/18402707/112980033-fa832800-9176-11eb-9f40-39a30d8c767b.png">
 
 
 ### Story Page Ads ( story_page_ads )
+
 1. These Ads will be displayed after first card in a story.
 
 <img width="765" alt="Screenshot 2021-03-31 at 12 21 39 PM" src="https://user-images.githubusercontent.com/18402707/113102463-b39b3e00-921b-11eb-8904-d1beab61b41d.png">
