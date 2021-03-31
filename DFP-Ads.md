@@ -7,7 +7,7 @@ There is a toggle for enabling ads in BlackKnight.
 3. Add the following key and respective values.
 
 
-Key | Value | Description
+Key | Type | Description
 --- | --- | ---
 dfp_ads | object | Contain keys related to ads
 enable_ads | boolean | Toggle for enabling ads on the site
@@ -59,16 +59,16 @@ slots:
 ## Loading Ads Asynchronously or Synchronously
 
 ### If `load_ads_synchronously` is false
-Will be loading the script related to ads on the frontend with a delay of few seconds. Here, the ads will not be loaded on initial page load hence there will be no impact on page performance.
+Will be loading the script related to ads on the frontend with a delay of few seconds. Here, the ads will not be loaded on initial page load hence there will be no impact on site performance.
 
 ### If `load_ads_synchronously` is true
-Will be loading the script related to ads on the initial page render and this will impact the page performance.
+Will be loading the script related to ads on the initial page render and this will impact the site performance.
 
 
 ## Lazy Loading
 Lazy loading enables pages to load faster, reduces resource consumption and contention, and improves view-ability rate by pausing the requesting and rendering of ads until they approach the user's viewport.
 
-### Sample code : 
+### Sample code -
 ```
         googletag.pubads().enableLazyLoad({
           fetchMarginPercent: fetch_margin_percent , ( If fetch_margin_percent is 500, fetch slots within 5 viewports )
@@ -84,6 +84,7 @@ Key-values can be used to target ads more granularly than ad units.
 
 For each ad request, you may pass one or more keys, each with one or more associated values. These key-values will be evaluated against targeting options configured at the line item-level in Ad Manager. For example, if you pass a custom key-value of pageType="home-page", line items targeted to the pageType, `home-page` will be eligible to serve, assuming all other criteria matches.
 
+### Sample code -
 ```
 googletag.cmd.push(function() {
   const responsiveAdSlot = googletag.defineSlot(path, size, id);
@@ -101,6 +102,27 @@ googletag.cmd.push(function() {
 })
 
 ```
+## Responsive ads
+
+Responsive ads extend multi-size ads and allow you to specify the size of the creatives to serve based on the size of the viewport of the browser making the request. This functionality can be used to control the size of creatives served to different types of devices (desktop, tablet, mobile, etc.).
+
+This is accomplished by defining a mapping between viewport size and ad size, then associating that mapping with an ad slot.
+
+```
+var mapping =
+    googletag.sizeMapping()
+             .addSize([1024, 768], [[750, 200], [728, 90]])
+             .addSize([640, 480], [300, 250])
+             .addSize([0, 0], [])
+             .build();
+responsiveAdSlot.defineSizeMapping(mapping);
+
+```
+In the above sample code, the mapping specifies:
+
+* When viewport >= 1024x768, ads sized 750x200 or 728x90 may serve.
+* When 1024x768 > viewport >= 640x480, ads sized 300x250 may serve.
+* When viewport < 640x480, no ads may serve.
 
 ## How to create Ads on Ad manager ?
 
