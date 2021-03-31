@@ -141,43 +141,11 @@ Which looks like below on Home page -
 
 <img width="674" alt="Screenshot 2021-03-30 at 4 42 37 PM" src="https://user-images.githubusercontent.com/18402707/112980033-fa832800-9176-11eb-9f40-39a30d8c767b.png">
 
-2. The ad unit name should be added in the BlackKnight config.
-3. The size of the ad unit and viewport size mapping values also should be added in BlackKnight config. 
-
-### Steps to add the values : 
-1. Open BlackKnight. 
-2. Click on the config files and check for `ads.yml` file.
-3. Search for `listing-page-ads` in that file. If not available, add it. 
-4. Add `adUnit`, `sizes` and `viewPortSizeMapping` parameters inside it and preferred values to the parameters as shown below.
-
-<img width="422" alt="Screenshot 2021-03-30 at 4 45 56 PM" src="https://user-images.githubusercontent.com/18402707/112980371-6cf40800-9177-11eb-8654-159be7602526.png">
-
-  The above ad slot will display different sized ads depending on the size of the 
-  browser viewport at page load time.
-   *  When viewport is 728x0, ads sized 728x90 may be displayed.
-   *  When viewport=0x0, ads sized 300x250 may be displayed.
-  
-5. Save the file after updating. 
 
 ## Story Page Ads
-1. These Ads will be displayed after each card in a story.
+1. These Ads will be displayed after first card in a story.
 
-<img width="540" alt="Screenshot 2021-03-30 at 4 50 47 PM" src="https://user-images.githubusercontent.com/18402707/112980923-2226c000-9178-11eb-95e7-df498ba8ec40.png">
+<img width="765" alt="Screenshot 2021-03-31 at 12 21 39 PM" src="https://user-images.githubusercontent.com/18402707/113102463-b39b3e00-921b-11eb-8904-d1beab61b41d.png">
 
-2. The ad unit name should be added in the BlackKnight config.
-3. The size of the ad unit and viewport size mapping values also should be added in BlackKnight config. 
 
-### Steps to add the values : 
-1. Open BlackKnight. 
-2. Click on the config files and check for `ads.yml` file.
-3. Search for `story-page-ads` in that file. If not available, add it. 
-4. Add `adUnit`, `sizes` and `viewPortSizeMapping` parameters inside it and preferred values to the parameters as shown below.
-
-<img width="426" alt="Screenshot 2021-03-30 at 4 52 01 PM" src="https://user-images.githubusercontent.com/18402707/112981051-471b3300-9178-11eb-90d8-51fcef47db6a.png">
-
-  The above ad slot will display different sized ads depending on the size of the 
-  browser viewport at page load time.
-   *  When viewport is 728x0, ads sized 728x90 will be displayed.
-   *  When viewport=0x0, ads sized 300x250 will be displayed.
-  
-5. Save the file after updating. 
+For more info on DFP Ads implementation check [here](https://developers.google.com/publisher-tag/guides/get-started)
