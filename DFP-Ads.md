@@ -164,29 +164,29 @@ For more info on DFP Ads implementation check [here](https://developers.google.c
 
 ### Terms
 
-**Network** - Company representing multiple advertisers and agencies.
+1. **Network** - Company representing multiple advertisers and agencies.
 
-**Advertiser** - Advertising organization purchasing your site inventory.
+1. **Advertiser** - Advertising organization purchasing your site inventory.
 
-**Ad serving** - The process by which DFP chooses the best ads to serve to an ad request, and then returns the corresponding creative code
+1. **Ad serving** - The process by which DFP chooses the best ads to serve to an ad request, and then returns the corresponding creative code
 
-**Ad tag** - HTML tags or JavaScript code generated and then included in the webpage or app source where the ads should be displayed.
+1. **Ad tag** - HTML tags or JavaScript code generated and then included in the webpage or app source where the ads should be displayed.
 
-**Ad unit** - Discrete spaces on your site for ads. You can define an ad unit on your site with a name, description, and dimensions.
+1. **Ad unit** - Discrete spaces on your site for ads. You can define an ad unit on your site with a name, description, and dimensions.
 
-**Company** - An advertiser, agency, or organization that buys ad space and supplies the creatives for line items. Each order is associated with a company, and you can invite company contacts to view reports about their campaigns.
+1. **Company** - An advertiser, agency, or organization that buys ad space and supplies the creatives for line items. Each order is associated with a company, and you can invite company contacts to view reports about their campaigns.
 
-**Creative** - A code snippet, file, or link that generates an ad. (The terms creative and ad may be used interchangeably.) DFP supports a variety of creative types, including Third-party, Image, DoubleClick tag, and DoubleClick Rich Media.
+1. **Creative** - A code snippet, file, or link that generates an ad. (The terms creative and ad may be used interchangeably.) DFP supports a variety of creative types, including Third-party, Image, DoubleClick tag, and DoubleClick Rich Media.
 
-**Creative assignment** - Type of assignment used to specify characteristics of how the creative is served, such as the click-through URL, the position of the creative in a sequential rotation, and so on.
+1. **Creative assignment** - Type of assignment used to specify characteristics of how the creative is served, such as the click-through URL, the position of the creative in a sequential rotation, and so on.
 
-**Creative association** - The assignment of one or more creatives to a line item.
+1. **Creative association** - The assignment of one or more creatives to a line item.
 
-**Creative rotation** - The technique by which multiple creatives assigned to a line item are displayed, either evenly, weighted, sequential, or optimized.
+1. **Creative rotation** - The technique by which multiple creatives assigned to a line item are displayed, either evenly, weighted, sequential, or optimized.
 
-**Line item** - An advertiser's commitment to purchase a specific number of ad impressions (CPM), user clicks (CPC), or time (CPD), on certain dates at a specified price. A line item specifies where an advertiser's ads will appear and may specify when an ad may be shown. 
+1. **Line item** - An advertiser's commitment to purchase a specific number of ad impressions (CPM), user clicks (CPC), or time (CPD), on certain dates at a specified price. A line item specifies where an advertiser's ads will appear and may specify when an ad may be shown. 
 
-**Order/Campaigns** - An agreement between an interactive advertising seller and a buyer that specifies the details of an advertising campaign. Orders contain one or more line items.
+1. **Order/Campaigns** - An agreement between an interactive advertising seller and a buyer that specifies the details of an advertising campaign. Orders contain one or more line items.
 
 Explain about creating creatives, line items, ad units, etc. (Sanjeev fill this up with screenshots)
 
