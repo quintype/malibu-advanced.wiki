@@ -1,9 +1,9 @@
 We decided to integrate Ads in our app using Vanilla JavaScript.
-## How to Enable ?
+## How to Enable?
 There is a toggle for enabling ads in BlackKnight. 
 ### Steps to enable the toggle: 
 1. Open BlackKnight. 
-2. Click on the config files and create `/app/config/ads.yml` file.
+2. Click on the config files and create the `/app/config/ads.yml` file.
 3. Add the following key and respective values.
 
 
@@ -60,14 +60,14 @@ slots:
 This object contains ad units with respective sizes.
 
 In the above sample config,
- * `top_ad` key required to get the ad config related to top ad. 
+ * `top_ad` key required to get the ad config related to the top ad. 
  *  `sizes` sizes of respective inventory.
- *  `view_port_size_mapping` used to map the ad unit based on viewport. In the above sample config of `top_ad`, ad unit of size 728x90 is served on viewport above 728 pixels and ad unit of size 320x50 is served on viewport between 0 pixels to 728.
+ *  `view_port_size_mapping` used to map the ad unit based on the viewport. In the above sample config of `top_ad`, the ad unit of size 728x90 is served on viewport above 728 pixels and the ad unit of size 320x50 is served on viewport between 0 pixels to 728.
 
 ## Loading Ads Asynchronously or Synchronously
 
 ### If `load_ads_synchronously` is false
-Will be loading the script related to ads on the frontend with a delay of few seconds. Here, the ads will not be loaded on initial page load, hence, there will be no impact on site performance.
+Will be loading the script related to ads on the frontend with a delay of few seconds. Here, the ads will not be loaded on the initial page load, so there will be no impact on site performance.
 
 ### If `load_ads_synchronously` is true
 Will be loading the script related to ads on the initial page render and this will impact the site performance.
@@ -138,7 +138,7 @@ In the above sample code, the mapping specifies:
 ### Top Ad ( top_ad )
 
 1. This ad shows up at the top of every page. 
-Which looks like below on Home page - 
+Which looks like below on the Home page - 
 
 <img width="1200" alt="Screenshot 2021-03-30 at 1 46 25 PM" src="https://user-images.githubusercontent.com/18402707/112956814-77ee6e80-915e-11eb-8f79-81eccdf8f639.png">
 
@@ -152,7 +152,7 @@ Which looks like below on Home page -
 
 ### Story Page Ads ( story_page_ads )
 
-1. These Ads will be displayed after first card in a story.
+1. These Ads will be displayed after the first card in a story.
 
 <img width="765" alt="Screenshot 2021-03-31 at 12 21 39 PM" src="https://user-images.githubusercontent.com/18402707/113102463-b39b3e00-921b-11eb-8904-d1beab61b41d.png">
 
@@ -160,13 +160,13 @@ Which looks like below on Home page -
 For more info on DFP Ads implementation check [here](https://developers.google.com/publisher-tag/guides/get-started)
 
 
-## How to create Ads on Ad manager ?
+## How to create Ads on Ad manager?
 
 ### Terms
 
 **Network** - Company representing multiple advertisers and agencies.
 
-**Advertiser** - Advertising organisation purchasing your site inventory.
+**Advertiser** - Advertising organization purchasing your site inventory.
 
 **Ad serving** - The process by which DFP chooses the best ads to serve to an ad request, and then returns the corresponding creative code
 
@@ -174,19 +174,19 @@ For more info on DFP Ads implementation check [here](https://developers.google.c
 
 **Ad unit** - Discrete spaces on your site for ads. You can define an ad unit on your site with a name, description, and dimensions.
 
-**Company** - An advertiser, agency, or organisation that buys ad space and supplies the creatives for line items. Each order is associated with a company, and you can invite company contacts to view reports about their campaigns.
+**Company** - An advertiser, agency, or organization that buys ad space and supplies the creatives for line items. Each order is associated with a company, and you can invite company contacts to view reports about their campaigns.
 
-**Creative** - A code snippet, file or link that generates an ad. (The terms creative and ad may be used interchangeably.) DFP supports a variety of creative types, including Third party, Image, DoubleClick tag, and DoubleClick Rich Media.
+**Creative** - A code snippet, file, or link that generates an ad. (The terms creative and ad may be used interchangeably.) DFP supports a variety of creative types, including Third-party, Image, DoubleClick tag, and DoubleClick Rich Media.
 
 **Creative assignment** - Type of assignment used to specify characteristics of how the creative is served, such as the click-through URL, the position of the creative in a sequential rotation, and so on.
 
 **Creative association** - The assignment of one or more creatives to a line item.
 
-**Creative rotation** - The technique by which multiple creatives assigned to a line item are displayed, either evenly, weighted, sequential, or optimised.
+**Creative rotation** - The technique by which multiple creatives assigned to a line item are displayed, either evenly, weighted, sequential, or optimized.
 
-**Line item** - An advertiser's commitment to purchase a specific number of ad impressions (CPM), user clicks (CPC), or time (CPD), on certain dates at a specified price. A line item specifies where an advertiser's ads will appear, and may specify when an ad may be shown. 
+**Line item** - An advertiser's commitment to purchase a specific number of ad impressions (CPM), user clicks (CPC), or time (CPD), on certain dates at a specified price. A line item specifies where an advertiser's ads will appear and may specify when an ad may be shown. 
 
 **Order/Campaigns** - An agreement between an interactive advertising seller and a buyer that specifies the details of an advertising campaign. Orders contain one or more line items.
 
-Explain about creating creatives, line items, ad units etc. (Sanjeev fill this up with screenshots)
+Explain about creating creatives, line items, ad units, etc. (Sanjeev fill this up with screenshots)
 
