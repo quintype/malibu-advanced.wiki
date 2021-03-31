@@ -3,29 +3,65 @@ We decided to integrate Ads in our app using Vanilla JavaScript.
 There is a toggle for enabling ads in BlackKnight. 
 ### Steps to enable the toggle: 
 1. Open BlackKnight. 
-2. Click on the config files and check for `ads.yml` file.
-3. Search for `enable_ads` key in that file. If key is not present, add it. 
-4. Make the value to `true`.
-5. Similarly update the `network-id`.
-5. And save the file.
+2. Click on the config files and create `/app/config/ads.yml` file.
+3. Add the following key and respective values.
 
-Done. Ads are enabled on your site. 
 
-## Choose your way to load the Ads
-### Loading Ads Asynchronously - 
-If you prefer to maintain the performance for your site than ads loading faster then you need to go with this flow. You will be observing a delay of few secs for the ads to load. 
-### Loading Ads Synchronously -  
-If performance is not considered then you can opt for this flow. In this flow, the Ads will load on the initial page render.
+Key | Value | Description
+--- | --- | ---
+dfp_ads | object | Contain keys related to ads
+enable_ads | boolean | Toggle for enabling ads on the site
+load_ads_synchronously  | boolean | Toggle for loading ads synchronously or asynchronously on the site 
+enable_lazy_load_ads | boolean | Toggle for enabling lazy loading the ads on the site
+fetch_margin_percent | number | It fetches slots within specified viewports
+render_margin_percent | number |  It renders slots within specified viewports
+mobile_scaling | number | It multiplies the specified value with the above values for mobile
+network_id | number | DFP network id
+slots | object |  Contain all the ad units required for the site
 
-We have provided a toggle to load the ads `Asynchronously` or `Synchronously`. You can choose either of them.
-### Steps to enable the toggle : 
-1. Open BlackKnight. 
-2. Click on the config files and check for `ads.yml` file.
-3. Search for `load_ads_synchronously` key in that file. If key is not present, add it. 
-4. If you prefer to load your ads synchronously, make the value to `true` orelse `false`.
-5. And save the file.
+Sample `/app/config/ads.yml` config file - 
+```
+dfp_ads:
+  load_ads_synchronously: false
+  enable_ads: true
+  enable_lazy_load_ads: true
+  fetch_margin_percent: 0
+  render_margin_percent: 0
+  mobile_scaling: 0
+network_id: "<-dfp network id->"
+slots:
+  top_ad:
+    ad_unit: "/<-dfp network id->/<-inventory name->"
+    sizes: [[728, 90], [320, 50]]
+    view_port_size_mapping:
+      - viewport: [728, 0]
+        sizes: [[728, 90]]
+      - viewport: [0, 0]
+        sizes: [[320, 50]]
+  listing_page_ads:
+    ad_unit: "/<-dfp network id->/<-inventory name->"
+    sizes: [[728, 90], [300, 250]]
+    view_port_size_mapping:
+      - viewport: [728, 0]
+        sizes: [[728, 90]]
+      - viewport: [0, 0]
+        sizes: [[300, 250]]
+  story_page_ads:
+    ad_unit: "/<-dfp network id->/<-inventory name->"
+    sizes: [[728, 90], [300, 250]]
+    view_port_size_mapping:
+      - viewport: [728, 0]
+        sizes: [[728, 90]]
+      - viewport: [0, 0]
+        sizes: [[300, 250]]
+```
 
-Done. 
+### If `load_ads_synchronously` is false
+Will be loading the script related to ads on the frontend with a delay of few seconds. Here, the ads will not be loaded on initial page load hence there will be no impact on page performance.
+
+### If `load_ads_synchronously` is true
+Will be loading the script related to ads on the initial page render and this will impact the page performance.
+
 
 ## Lazy Loading
 Lazy loading enables pages to load faster, reduces resource consumption and contention, and improves view-ability rate by pausing the requesting and rendering of ads until they approach the user's viewport.
@@ -33,21 +69,13 @@ Lazy loading enables pages to load faster, reduces resource consumption and cont
 ### Sample code : 
 ```
         googletag.pubads().enableLazyLoad({
-          fetchMarginPercent: 500, ( Fetch slots within 5 viewports )
-          renderMarginPercent: 200, ( Render slots within 2 viewports )
-          mobileScaling: 2.0 ( Double the above values on mobile, where viewports are smaller and users tend to scroll faster )
+          fetchMarginPercent: fetch_margin_percent , ( If fetch_margin_percent is 500, fetch slots within 5 viewports )
+          renderMarginPercent: render_margin_percent, ( If render_margin_percent is 200, render slots within 2 viewports )
+          mobileScaling: mobile_scaling ( If mobile_scaling is 2.0, it doubles the above values on mobile, where viewports are smaller and users tend to scroll faster )
         });
 ```
-The values for the above parameters `fetchMarginPercent`, `renderMarginPercent` and `mobileScaling` can be changed. By default, the values are `0`. 
-There is a toggle for lazy loading ads. If you prefer to enable this feature, follow the below steps. 
-### Steps to change/add the parameter values: 
-1. Open BlackKnight. 
-2. Click on the config files and check for `ads.yml` file.
-3. Search for `enable_lazy_load_ads` and the parameters in that file. If not available, add them. 
-4. Make this `enable_lazy_load_ads` key's value to `true` and add preferred values to the parameters.
-5. And save the file. 
- 
-Done. 
+The values for the above parameters `fetch_margin_percent`, `render_margin_percent` and `mobile_scaling`, by default is `0`. 
+
 
 ## How to create Ads on Ad manager ?
 
@@ -79,32 +107,35 @@ Done.
 
 Explain about creating creatives, line items, ad units etc. (Sanjeev fill this up with screenshots)
 
-After creating the Ads in Ad manager, you need to specify the slots and sizes for your ads to show up on pages in the frontend. 
 
-## Top Ad 
+## Slots 
+
+This object contains ad units with respective sizes.
+
+```
+slots:
+  top_ad:
+    ad_unit: "/<-dfp network id->/<-inventory name->"
+    sizes: [[728, 90], [320, 50]]
+    view_port_size_mapping:
+      - viewport: [728, 0]
+        sizes: [[728, 90]]
+      - viewport: [0, 0]
+        sizes: [[320, 50]]
+
+```
+In the above sample config,
+ * `top_ad` is the key required to get the ad config related to top ad. 
+ *  `sizes` key is the inventory's respective sizes.
+ *  `view_port_size_mapping` key is used to map the ad unit based on viewport. In the above sample config of `top_ad`, ad unit of size 728x90 is served on viewport above 728 pixels and ad unit of size 320x50 is served on viewport between 0 pixels to 728.
+
+## Top Ad (top_ad )
 1. This ad shows up at the top of every page. 
 Which looks like below on Home page - 
 
 <img width="1200" alt="Screenshot 2021-03-30 at 1 46 25 PM" src="https://user-images.githubusercontent.com/18402707/112956814-77ee6e80-915e-11eb-8f79-81eccdf8f639.png">
 
-2. The ad unit name should be added in the BlackKnight config.
-3. The size of the ad unit and viewport size mapping values also should be added in BlackKnight config. 
-
-### Steps to add the values : 
-1. Open BlackKnight. 
-2. Click on the config files and check for `ads.yml` file.
-3. Search for `top-ad` in that file. If not available, add it. 
-4. Add `adUnit`, `sizes` and `viewPortSizeMapping` parameters inside it and preferred values to the parameters as shown below.
-
-<img width="374" alt="Screenshot 2021-03-30 at 1 54 40 PM" src="https://user-images.githubusercontent.com/18402707/112957866-7e311a80-915f-11eb-90b9-a464023e37d0.png">
-
-  The above ad slot will display different sized ads depending on the size of the 
-  browser viewport at page load time.
-   *  When viewport is 728x0, ads sized 728x90 may be displayed.
-   *  When viewport=0x0, ads sized 320x50 may be displayed.
   
-5. Save the file after updating. 
-
 ## Listing Page Ads
 1. These Ads will be displayed after each collection on all listing pages. 
 
