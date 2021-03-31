@@ -56,6 +56,8 @@ slots:
         sizes: [[300, 250]]
 ```
 
+## Loading Ads Asynchronously or Synchronously
+
 ### If `load_ads_synchronously` is false
 Will be loading the script related to ads on the frontend with a delay of few seconds. Here, the ads will not be loaded on initial page load hence there will be no impact on page performance.
 
@@ -76,6 +78,29 @@ Lazy loading enables pages to load faster, reduces resource consumption and cont
 ```
 The values for the above parameters `fetch_margin_percent`, `render_margin_percent` and `mobile_scaling`, by default is `0`. 
 
+## Key-Value Pairing 
+
+Key-values can be used to target ads more granularly than ad units. 
+
+For each ad request, you may pass one or more keys, each with one or more associated values. These key-values will be evaluated against targeting options configured at the line item-level in Ad Manager. For example, if you pass a custom key-value of pageType="home-page", line items targeted to the pageType, `home-page` will be eligible to serve, assuming all other criteria matches.
+
+```
+googletag.cmd.push(function() {
+  const responsiveAdSlot = googletag.defineSlot(path, size, id);
+  if (responsiveAdSlot) {
+    responsiveAdSlot
+    .addService(googletag.pubads())
+    .setTargeting("pageType", pageType)
+    .setTargeting("environment", environment)
+    .setTargeting("sectionSlug", sectionSlug)
+    .setTargeting("sectionId", sectionId)
+    .setTargeting("storyId", storyId)
+    .setTargeting("sectionList", sectionList)
+    .setTargeting("tagList", tagList);
+  }
+})
+
+```
 
 ## How to create Ads on Ad manager ?
 
