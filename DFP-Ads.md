@@ -152,7 +152,7 @@ Which looks like below on the Home page -
 
 ### Story Page Ads ( story_page_ads )
 
-1. These Ads will be displayed after the first card in a story.
+1. This Ad will be displayed after the first card in a story.
 
 <img width="765" alt="Screenshot 2021-03-31 at 12 21 39 PM" src="https://user-images.githubusercontent.com/18402707/113102463-b39b3e00-921b-11eb-8904-d1beab61b41d.png">
 
