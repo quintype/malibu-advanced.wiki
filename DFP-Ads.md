@@ -60,14 +60,14 @@ slots:
 This object contains ad units with respective sizes.
 
 In the above sample config,
- * `top_ad` Key required to get the ad config related to top ad. 
- *  `sizes` Sizes of respective inventory.
- *  `view_port_size_mapping` Used to map the ad unit based on viewport. In the above sample config of `top_ad`, ad unit of size 728x90 is served on viewport above 728 pixels and ad unit of size 320x50 is served on viewport between 0 pixels to 728.
+ * `top_ad` key required to get the ad config related to top ad. 
+ *  `sizes` sizes of respective inventory.
+ *  `view_port_size_mapping` used to map the ad unit based on viewport. In the above sample config of `top_ad`, ad unit of size 728x90 is served on viewport above 728 pixels and ad unit of size 320x50 is served on viewport between 0 pixels to 728.
 
 ## Loading Ads Asynchronously or Synchronously
 
 ### If `load_ads_synchronously` is false
-Will be loading the script related to ads on the frontend with a delay of few seconds. Here, the ads will not be loaded on initial page load hence there will be no impact on site performance.
+Will be loading the script related to ads on the frontend with a delay of few seconds. Here, the ads will not be loaded on initial page load, hence, there will be no impact on site performance.
 
 ### If `load_ads_synchronously` is true
 Will be loading the script related to ads on the initial page render and this will impact the site performance.
