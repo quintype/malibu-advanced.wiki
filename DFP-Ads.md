@@ -60,9 +60,9 @@ slots:
 This object contains ad units with respective sizes.
 
 In the above sample config,
- * `top_ad` is the key required to get the ad config related to top ad. 
- *  `sizes` key is the inventory's respective sizes.
- *  `view_port_size_mapping` key is used to map the ad unit based on viewport. In the above sample config of `top_ad`, ad unit of size 728x90 is served on viewport above 728 pixels and ad unit of size 320x50 is served on viewport between 0 pixels to 728.
+ * `top_ad` Key required to get the ad config related to top ad. 
+ *  `sizes` Sizes of respective inventory.
+ *  `view_port_size_mapping` Used to map the ad unit based on viewport. In the above sample config of `top_ad`, ad unit of size 728x90 is served on viewport above 728 pixels and ad unit of size 320x50 is served on viewport between 0 pixels to 728.
 
 ## Loading Ads Asynchronously or Synchronously
 
