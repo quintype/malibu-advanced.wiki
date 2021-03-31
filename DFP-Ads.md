@@ -145,20 +145,20 @@ In the above sample config,
  *  `sizes` key is the inventory's respective sizes.
  *  `view_port_size_mapping` key is used to map the ad unit based on viewport. In the above sample config of `top_ad`, ad unit of size 728x90 is served on viewport above 728 pixels and ad unit of size 320x50 is served on viewport between 0 pixels to 728.
 
-## Top Ad (top_ad )
+## Top Ad ( top_ad )
 1. This ad shows up at the top of every page. 
 Which looks like below on Home page - 
 
 <img width="1200" alt="Screenshot 2021-03-30 at 1 46 25 PM" src="https://user-images.githubusercontent.com/18402707/112956814-77ee6e80-915e-11eb-8f79-81eccdf8f639.png">
 
   
-## Listing Page Ads
+## Listing Page Ads ( listing_page_ads )
 1. These Ads will be displayed after each collection on all listing pages. 
 
 <img width="674" alt="Screenshot 2021-03-30 at 4 42 37 PM" src="https://user-images.githubusercontent.com/18402707/112980033-fa832800-9176-11eb-9f40-39a30d8c767b.png">
 
 
-## Story Page Ads
+## Story Page Ads ( story_page_ads )
 1. These Ads will be displayed after first card in a story.
 
 <img width="765" alt="Screenshot 2021-03-31 at 12 21 39 PM" src="https://user-images.githubusercontent.com/18402707/113102463-b39b3e00-921b-11eb-8904-d1beab61b41d.png">
