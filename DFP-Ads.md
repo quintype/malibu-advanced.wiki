@@ -261,9 +261,13 @@ There is a URL that shows the rendering of ads. Once the ads start to show up on
 **URL** https://pubads.g.doubleclick.net/gampad/adx?iu=/5463099287/BannerAd&sz=728x90&c=213123123&m=text/html&cust_params=pageType%3Dhome-page
 
 Parameters:
+
 5463099287 - The account ID of the adManager.
-BannerAd - The adUnit
+
+BannerAd - The adUnit.
+
 sz - the size of the creative to be displayed.
+
 cust_params - this is the part of the URL which shows the custom targeting. 
 
 
