@@ -257,6 +257,8 @@ Once Saved after entering all the details, AdManager asks to add creatives.
 Since Google AdManager is a single-page application, the orders page needs to be reloaded for the data to get updated.
 The ads start to get rendered on the front end once the status of the Line Items turns to "Delivering".
 
+There is a ~15min time gap for the ads' creative to show up.
+
 There is a URL that shows the rendering of ads. Once the ads start to show up on hitting the URL, the ads will show up on the front end of the application.
 **URL** https://pubads.g.doubleclick.net/gampad/adx?iu=/5463099287/BannerAd&sz=728x90&c=213123123&m=text/html&cust_params=pageType%3Dhome-page
 
