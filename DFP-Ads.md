@@ -240,6 +240,7 @@ Once Saved after entering all the details, AdManager asks to add creatives.
 <img width="1232" alt="Screenshot 2021-04-12 at 12 41 31 PM" src="https://user-images.githubusercontent.com/15703500/114354854-6b214000-9b8c-11eb-9680-8ba8e1dfaaa3.png">
 
 3. Once the creatives are uploaded, click on Continue.
+
 4. Set the destination URL from Bulk Edit.
 
 <img width="1212" alt="Screenshot 2021-04-12 at 12 48 38 PM" src="https://user-images.githubusercontent.com/15703500/114355695-690bb100-9b8d-11eb-825c-56df21328f55.png">
