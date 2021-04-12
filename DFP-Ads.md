@@ -188,62 +188,79 @@ For more info on DFP Ads implementation check [here](https://developers.google.c
 
 1. **Order/Campaigns** - An agreement between an interactive advertising seller and a buyer that specifies the details of an advertising campaign. Orders contain one or more line items.
 
-**Google Ad Manager**
 
-Let's see how to create Ad Units, Orders, Line Items, and add creatives for the Line Items for the creative to get displayed on the pages.
+## **Google Ad Manager**
+
+Let's see how to create ad units, orders, line items, and add creatives for the line items for the creative to get displayed on the pages.
 An AdUnit is just a space that doesn't start to serve immediately after it's created. An order needs to be created which should have a LineItem, and the creatives for the ad to start delivering. 
 
 
-**How to create an adUnit in Google Ad Manager?** 
+## **How to create an adunit in Google Ad Manager?**
 
-AdUnits are a part of the Inventory section of the Ad Manager. 
+Adunits are a part of the Inventory section of the Ad Manager. 
 1. Click on the dropdown for Inventory and click on Ad Units.
-2. Click on New ad unit
+2. Click on the new ad unit
 3. Choose the parent ad unit as Top Level, enter the name, enter the code, select the sizes and click on save.
-4. Now, this is just a space and the adUnit will not start to show up immediately
-AdUnits need orders, LineItems and creatives for it to get displayed on the targeted page.
+4. Now, this is just space and the adUnit will not start to show up immediately
+AdUnits need orders, LineItems, and creatives for them to get displayed on the targeted page.
+
 
 <img width="874" alt="Screenshot 2021-04-12 at 12 08 08 PM" src="https://user-images.githubusercontent.com/15703500/114351079-c0a71e00-9b87-11eb-9ffa-783f10d0c073.png">
 
 
 
 
-**How to create an order for an Adunit?**
+## **How to create an order for an Adunit?**
 
-1. Orders are a part of Delivery section of the Ad Manager.
+1. Orders are a part of the Delivery section of the Ad Manager.
 2. Click on the Delivery dropdown and click on Orders
 3. Click on New Order, enter the name, enter the Advertiser and click on Save.
 
+
 <img width="869" alt="Screenshot 2021-04-12 at 12 11 55 PM" src="https://user-images.githubusercontent.com/15703500/114351460-475bfb00-9b88-11eb-9c32-2708d51987ad.png">
+
+
 
 <img width="782" alt="Screenshot 2021-04-12 at 12 12 40 PM" src="https://user-images.githubusercontent.com/15703500/114351539-62c70600-9b88-11eb-9209-34a2fd152bf8.png">
 
 
-Once Saved, the Line Item needs to be added to the created order. 
+
+
+Once Saved, the line item needs to be added to the created order. 
+
+
+## How to create a line item for the created order?
+
 
 <img width="786" alt="Screenshot 2021-04-12 at 12 22 42 PM" src="https://user-images.githubusercontent.com/15703500/114352693-c998ef00-9b89-11eb-969a-23963a6da8b2.png">
 
-1. Click on the New Line Item button and the adType window would be shown. 
+1. Click on the new line item button and the adType window would be shown. 
 2. Click on "Select Display Ad" and enter the details.
 3. Enter the name.
-4. Select Line Item Type as 'Sponsorship'
-5. Add the expected Creative Sizes
-6. Select the Start Time as Immediately and End Time as Unlimited.
-7. Scroll down to the targeting part and choose the adUnit that needs to be targeted from the Inventory, add any custom targeting if any, and click on Save
+4. Select line item type as 'Sponsorship'
+5. Add the expected creative sizes
+6. Select the start time as **Immediately** and end time as **Unlimited**.
+7. Scroll down to the targeting part and choose the adUnit that needs to be targeted from the inventory, add any custom targeting if any, and click on Save
 
 <img width="615" alt="Screenshot 2021-04-12 at 12 31 59 PM" src="https://user-images.githubusercontent.com/15703500/114353815-15986380-9b8b-11eb-8c28-43ebcdd396ce.png">
 
 Once Saved after entering all the details, AdManager asks to add creatives.
-1. Click on Manage Creatives on the right-hand corner.
+
+## **How to add creatives to the line items?**
+
+1. Click on "Manage Creatives" on the right-hand corner.
 2. Click on "Add Creatives" or "Bulk Upload Creatives" and choose the appropriate creatives of the respective sizes.
 
+
 <img width="1232" alt="Screenshot 2021-04-12 at 12 41 31 PM" src="https://user-images.githubusercontent.com/15703500/114354854-6b214000-9b8c-11eb-9680-8ba8e1dfaaa3.png">
+
 
 3. Once the creatives are uploaded, click on Continue.
 
 4. Set the destination URL from Bulk Edit.
 
 <img width="1212" alt="Screenshot 2021-04-12 at 12 48 38 PM" src="https://user-images.githubusercontent.com/15703500/114355695-690bb100-9b8d-11eb-825c-56df21328f55.png">
+
 
 5. Click on Done and click on Save.
 6. Just adding the creatives will not solve the purpose of rendering an ad. The Order needs to be approved.
