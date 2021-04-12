@@ -188,7 +188,7 @@ For more info on DFP Ads implementation check [here](https://developers.google.c
 
 1. **Order/Campaigns** - An agreement between an interactive advertising seller and a buyer that specifies the details of an advertising campaign. Orders contain one or more line items.
 
-Explain about creating creatives, line items, ad units, etc. (Sanjeev fill this up with screenshots)
+**Google Ad Manager**
 
 Let's see how to create Ad Units, Orders, Line Items, and add creatives for the Line Items for the creative to get displayed on the pages.
 An AdUnit is just a space that doesn't start to serve immediately after it's created. An order needs to be created which should have a LineItem, and the creatives for the ad to start delivering. 
