@@ -210,6 +210,7 @@ ad-units are a part of the Inventory section of the Ad Manager.
 
 ## **How to create an order for an ad-unit?**
 
+
 1. Orders are a part of the delivery section of the Ad manager.
 2. Click on the delivery dropdown and click on orders
 3. Click on `New order`, enter the details and click on `Save`.
@@ -257,6 +258,7 @@ ad-units are a part of the Inventory section of the Ad Manager.
 
 
 ## **How to add creatives to the line items?**
+
 
 1. Click on `Manage Creatives` on the right-hand corner.
 2. Click on `Add Creatives` or `Bulk Upload Creatives` and choose the appropriate creatives of the respective sizes.
