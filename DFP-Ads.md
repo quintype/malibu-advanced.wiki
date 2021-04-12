@@ -199,7 +199,7 @@ An ad-unit is just a space that doesn't start to serve immediately after it's cr
 ad-units are a part of the Inventory section of the Ad Manager. 
 1. Click on the dropdown for inventory and click on Ad units.
 2. Click on the new ad unit.
-3. Choose the parent ad unit as Top Level, enter the name, enter the code, select the sizes and click on save.
+3. Choose the parent ad unit as `Top Level`, enter the name, enter the code, select the sizes and click on save.
 
 
 
@@ -231,7 +231,11 @@ ad-units are a part of the Inventory section of the Ad Manager.
 
 1. Click on the new line item button and the ad type window would be shown. 
 2. Click on `Select Display Ad` and enter the details.
-3. Scroll down to the targeting part and choose the ad-unit that needs to be targeted from the inventory, add any custom targeting if any, and click on `Save`
+3. Scroll down to the targeting part and choose the ad-unit that needs to be targeted from the inventory, add any custom targeting if any, and click on `Save`.
+4. Once Saved after entering all the details, creatives need to be added.
+
+
+
 
 <img width="786" alt="Screenshot 2021-04-12 at 12 22 42 PM" src="https://user-images.githubusercontent.com/15703500/114352693-c998ef00-9b89-11eb-969a-23963a6da8b2.png">
 
@@ -249,7 +253,6 @@ ad-units are a part of the Inventory section of the Ad Manager.
 
 
 
-Once Saved after entering all the details, creatives need to be added.
 
 
 
