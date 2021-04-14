@@ -240,8 +240,24 @@ ad-units are a part of the inventory section of the Ad Manager.
 3. Scroll down to the targeting part and choose the ad-unit that needs to be targeted from the inventory, add any custom targeting if any, and click on `Save`.
 4. Once Saved after entering all the details, creatives need to be added.
 
+![screenshot5](https://user-images.githubusercontent.com/15703500/114744508-65ce1c00-9d6b-11eb-9871-5b4df6420e92.jpg)
 
 
+
+![screenshot6](https://user-images.githubusercontent.com/15703500/114744605-7ed6cd00-9d6b-11eb-9c4f-5e032ed3b2dd.jpg)
+
+
+
+
+
+
+
+
+
+
+
+
+![screenshot7](https://user-images.githubusercontent.com/15703500/114745391-3a97fc80-9d6c-11eb-872a-8775d5635290.jpg)
 
 
 
@@ -249,24 +265,25 @@ ad-units are a part of the inventory section of the Ad Manager.
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
-
-
-
-
-
 ## **How to add creatives to the line items?**
 
 
 1. Click on `Manage Creatives` on the right-hand corner.
 2. Click on `Add Creatives` or `Bulk Upload Creatives` and choose the appropriate creatives of the respective sizes.
 3. Once the creatives are uploaded, click on continue.
-4. Set the destination URL from bulk edit.
+4. Set the destination URL from `Bulk Edit`.
 5. Click on `Done` and save.
 6. The order needs to be approved.
 7. Click on the created order, select the line item and click on `Approve`.
 
 
+<img width="1200" alt="Screenshot 2021-04-14 at 10 03 43 PM" src="https://user-images.githubusercontent.com/15703500/114746364-4932e380-9d6d-11eb-8e84-5898757705b5.png">
 
+
+<img width="893" alt="Screenshot 2021-04-14 at 10 05 40 PM" src="https://user-images.githubusercontent.com/15703500/114746591-8eefac00-9d6d-11eb-8983-2973f7ed3054.png">
+
+
+<img width="627" alt="Screenshot 2021-04-14 at 10 11 02 PM" src="https://user-images.githubusercontent.com/15703500/114747290-4edcf900-9d6e-11eb-8763-b9ad28db1cea.png">
 
 
 
@@ -278,11 +295,23 @@ ad-units are a part of the inventory section of the Ad Manager.
 The ads start to render once the status of the line items become `Delivering`.
 
 
-The rendering of ads can be verified from the URL shown below.
+The rendering of ads can be verified from the URL.
+
 https://pubads.g.doubleclick.net/gampad/adx?iu=/`{ad-manager-id}`/`{ad-unit-name}`&sz=`{creative-size}`&c=213123123&m=text/html&cust_params=`{custom-target}`%3D`{custom-target-type}`
 
 
+| Parametres    | Description                                                   |
+|---------------|---------------------------------------------------------------|
+| ad-manager-id | The account ID of the ad manager.                             |
+| ad-unit-name  | The ad-unit.                                                  |
+| creative-size | the size of the creative to be displayed.Ex: 728x90, 320x50    |
+| cust_params   | this is the part of the URL which shows the custom targeting. |
 
+
+
+There could be other targeting parameters as well. The URL needs to be appended with `&` other targeting parameters that can be added.
+
+Ex: https://pubads.g.doubleclick.net/gampad/adx?iu=/`{ad-manager-id}`/`{ad-unit-name}`&sz=`{creative-size}`&c=213123123&m=text/html&cust_params=`{custom-target}`%3D`{custom-target-type}`&`{custom-target}`%3D`{custom-target-type}`
 
 
 
