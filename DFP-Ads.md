@@ -58,10 +58,12 @@ slots | object |  Contain all the ad units required for the site
 
 This object contains ad units with respective sizes.
 
-In the above sample config,
- * `top_ad` key required to get the ad config related to the top ad. 
- *  `sizes` sizes of respective inventory.
- *  `view_port_size_mapping` used to map the ad unit based on the viewport. In the above sample config of `top_ad`, the ad unit of size 728x90 is served on viewport above 728 pixels and the ad unit of size 320x50 is served on viewport between 0 pixels to 728.
+Key | Description
+--- | ---
+top_ad | Key required to get the ad config related to the top ad.
+ad_unit | It is the dfp network id followed by inventory name.
+sizes | Sizes of respective inventory.
+view_port_size_mapping  | Used to map the ad unit based on the viewport. In the above sample config of `top_ad`, the ad unit of size 728x90 is served on viewport above 728 pixels and the ad unit of size 320x50 is served on viewport between 0 pixels to 728.
 
 ## Loading Ads Asynchronously or Synchronously
 
