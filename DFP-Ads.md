@@ -313,6 +313,10 @@ There could be other targeting parameters as well. The URL needs to be appended 
 
 Ex: https://pubads.g.doubleclick.net/gampad/adx?iu=/`{ad-manager-id}`/`{ad-unit-name}`&sz=`{creative-size}`&c=213123123&m=text/html&cust_params=`{custom-target}`%3D`{custom-target-type}`&`{custom-target}`%3D`{custom-target-type}`
 
+Let's consider this live example.
+
+https://pubads.g.doubleclick.net/gampad/adx?iu=/5463099287/BannerAd&sz=728x90&c=213123123&m=text/html&cust_params=pageType%3Dhome-page
+
 
 
 
