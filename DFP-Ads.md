@@ -205,7 +205,7 @@ ad-units are a part of the inventory section of the Ad Manager.
 
 <img width="874" alt="Screenshot 2021-04-12 at 12 08 08 PM" src="https://user-images.githubusercontent.com/15703500/114351079-c0a71e00-9b87-11eb-9ffa-783f10d0c073.png">
 
-
+--------------------------------------------------------------------------------------------------------------------------------------------
 
 
 ## **How to create an order for an ad-unit?**
@@ -224,7 +224,7 @@ ad-units are a part of the inventory section of the Ad Manager.
 <img width="782" alt="Screenshot 2021-04-12 at 12 12 40 PM" src="https://user-images.githubusercontent.com/15703500/114351539-62c70600-9b88-11eb-9209-34a2fd152bf8.png">
 
 
-
+--------------------------------------------------------------------------------------------------------------------------------------------
 
 
 ## How to create a line item for the created order?
@@ -251,6 +251,7 @@ ad-units are a part of the inventory section of the Ad Manager.
 
 
 
+--------------------------------------------------------------------------------------------------------------------------------------------
 
 
 
@@ -285,6 +286,9 @@ ad-units are a part of the inventory section of the Ad Manager.
 
 
 <img width="1440" alt="Screenshot 2021-04-12 at 12 53 49 PM" src="https://user-images.githubusercontent.com/15703500/114356368-226a8680-9b8e-11eb-92f4-9dc1a53a1715.png">
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------
 
 
 The ads start to get rendered once the status of the line items turns to `Delivering`.
