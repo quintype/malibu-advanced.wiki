@@ -291,21 +291,11 @@ ad-units are a part of the inventory section of the Ad Manager.
 --------------------------------------------------------------------------------------------------------------------------------------------
 
 
-The ads start to get rendered once the status of the line items turns to `Delivering`.
+The ads start to render once the status of the line items become `Delivering`.
 
 
-The ads can be verified from a URL shown below.
+The rendering of ads can be verified from the URL shown below.
 **URL** https://pubads.g.doubleclick.net/gampad/adx?iu=/`{ad-manager-id}`/`{ad-unit-name}`&sz=`{creative-size}`&c=213123123&m=text/html&cust_params=`{custom-target}`%3D`{custom-target-type}`
-
-Parameters:
-
-ad-manager-id - The account ID of the ad manager.
-
-ad-unit-name - The ad-unit.
-
-creative-size - the size of the creative to be displayed.
-
-cust_params - this is the part of the URL which shows the custom targeting. 
 
 
 
