@@ -202,8 +202,8 @@ ad-units are a part of the inventory section of the Ad Manager.
 3. Choose the parent ad unit as `Top Level`, enter the details and save.
 
 
+![screenshot2](https://user-images.githubusercontent.com/15703500/114691868-bcb8fe80-9d35-11eb-9c43-3b4fd687e63f.jpg)
 
-<img width="874" alt="Screenshot 2021-04-12 at 12 08 08 PM" src="https://user-images.githubusercontent.com/15703500/114351079-c0a71e00-9b87-11eb-9ffa-783f10d0c073.png">
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
