@@ -1,23 +1,9 @@
-We decided to integrate Ads in our app using Vanilla JavaScript.
 ## How to Enable?
 There is a toggle for enabling ads in BlackKnight. 
 ### Steps to enable the toggle: 
 1. Open BlackKnight. 
-2. Click on the config files and create the `/app/config/ads.yml` file.
+2. Click on the config files and check for the `/app/config/ads.yml` file. If the file is not present add the file.
 3. Add the following key and respective values.
-
-
-Key | Type | Description
---- | --- | ---
-dfp_ads | object | Contain keys related to ads
-enable_ads | boolean | Toggle for enabling ads on the site
-load_ads_synchronously  | boolean | Toggle for loading ads synchronously or asynchronously on the site 
-enable_lazy_load_ads | boolean | Toggle for enabling lazy loading the ads on the site
-fetch_margin_percent | number | It fetches slots within specified viewports
-render_margin_percent | number |  It renders slots within specified viewports
-mobile_scaling | number | It multiplies the specified value with the above values for mobile
-network_id | number | DFP network id
-slots | object |  Contain all the ad units required for the site
 
 Sample `/app/config/ads.yml` config file - 
 ```
@@ -55,6 +41,19 @@ slots:
       - viewport: [0, 0]
         sizes: [[300, 250]]
 ```
+
+Key | Type | Description
+--- | --- | ---
+dfp_ads | object | Contain keys related to ads
+enable_ads | boolean | Toggle for enabling ads on the site
+load_ads_synchronously  | boolean | Toggle for loading ads synchronously or asynchronously on the site 
+enable_lazy_load_ads | boolean | Toggle for enabling lazy loading the ads on the site
+fetch_margin_percent | number | It fetches slots within specified viewports
+render_margin_percent | number |  It renders slots within specified viewports
+mobile_scaling | number | It multiplies the specified value with the above values for mobile
+network_id | number | DFP network id
+slots | object |  Contain all the ad units required for the site
+
 ## Slots 
 
 This object contains ad units with respective sizes.
