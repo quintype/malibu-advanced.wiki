@@ -89,7 +89,7 @@ The values for the above parameters `fetch_margin_percent`, `render_margin_perce
 
 Key-values can be used to target ads more granularly than ad units. 
 
-For each ad request, you may pass one or more keys, each with one or more associated values. These key-values will be evaluated against targeting options configured at the line item-level in Ad Manager. For example, if you pass a custom key-value of pageType="home-page", line items targeted to the pageType, `home-page` will be eligible to serve, assuming all other criteria matches.
+For each ad request, you may pass one or more keys, each with one or more associated values. These key-values will be evaluated against targeting options configured at the line item-level in Ad Manager. For example, if you pass a custom key-value of pageType="home-page", line items targeted to the pageType, `home-page` will be eligible to serve.
 
 ### Sample code -
 ```
@@ -135,7 +135,7 @@ In the above sample code, the mapping specifies:
 
 ### Top Ad ( top_ad )
 
-1. This ad shows up at the top of every page. 
+* This ad shows up at the top of every page. 
 Which looks like below on the Home page - 
 
 <img width="1200" alt="Screenshot 2021-03-30 at 1 46 25 PM" src="https://user-images.githubusercontent.com/18402707/112956814-77ee6e80-915e-11eb-8f79-81eccdf8f639.png">
@@ -143,14 +143,14 @@ Which looks like below on the Home page -
   
 ### Listing Page Ads ( listing_page_ads )
 
-1. These Ads will be displayed after each collection on all listing pages. 
+* These Ads will be displayed after each collection on all listing pages. 
 
 <img width="674" alt="Screenshot 2021-03-30 at 4 42 37 PM" src="https://user-images.githubusercontent.com/18402707/112980033-fa832800-9176-11eb-9f40-39a30d8c767b.png">
 
 
 ### Story Page Ads ( story_page_ads )
 
-1. This Ad will be displayed after the first card in a story.
+* This Ad will be displayed after the first card in a story.
 
 <img width="765" alt="Screenshot 2021-03-31 at 12 21 39 PM" src="https://user-images.githubusercontent.com/18402707/113102463-b39b3e00-921b-11eb-8904-d1beab61b41d.png">
 
