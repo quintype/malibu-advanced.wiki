@@ -67,12 +67,9 @@ view_port_size_mapping  | Used to map the ad unit based on the viewport. In the 
 
 ## Loading Ads Asynchronously or Synchronously
 
-### If `load_ads_synchronously` is false
-Will be loading the script related to ads on the frontend with a delay of few seconds. Here, the ads will not be loaded on the initial page load, so there will be no impact on site performance.
+1. If load_ads_synchronously is `false`: it will be loading the script related to ads on the frontend with a delay of few seconds. Here, the ads will not be loaded on the initial page load, so there will be no impact on site performance.
 
-### If `load_ads_synchronously` is true
-Will be loading the script related to ads on the initial page render and this will impact the site performance.
-
+2. If load_ads_synchronously is `true`: it will be loading the script related to ads on the initial page render and this will impact the site performance.
 
 ## Lazy Loading
 
@@ -80,11 +77,11 @@ Lazy loading enables pages to load faster, reduces resource consumption and cont
 
 ### Sample code -
 ```
-        googletag.pubads().enableLazyLoad({
-          fetchMarginPercent: fetch_margin_percent , ( If fetch_margin_percent is 500, fetch slots within 5 viewports )
-          renderMarginPercent: render_margin_percent, ( If render_margin_percent is 200, render slots within 2 viewports )
-          mobileScaling: mobile_scaling ( If mobile_scaling is 2.0, it doubles the above values on mobile, where viewports are smaller and users tend to scroll faster )
-        });
+googletag.pubads().enableLazyLoad({
+  fetchMarginPercent: fetch_margin_percent , ( If fetch_margin_percent is 500, fetch slots within 5 viewports )
+  renderMarginPercent: render_margin_percent, ( If render_margin_percent is 200, render slots within 2 viewports )
+  mobileScaling: mobile_scaling ( If mobile_scaling is 2.0, it doubles the above values on mobile, where viewports are smaller and users tend to scroll faster )
+});
 ```
 The values for the above parameters `fetch_margin_percent`, `render_margin_percent` and `mobile_scaling`, by default is `0`. 
 
