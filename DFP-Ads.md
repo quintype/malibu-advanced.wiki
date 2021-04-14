@@ -196,10 +196,10 @@ An ad-unit is just a space that doesn't start to serve immediately after it's cr
 
 ## **How to create an ad-unit in Google Ad manager?**
 
-ad-units are a part of the Inventory section of the Ad Manager. 
+ad-units are a part of the inventory section of the Ad Manager. 
 1. Click on the dropdown for inventory and click on Ad units.
 2. Click on the new ad unit.
-3. Choose the parent ad unit as `Top Level`, enter the name, enter the code, select the sizes and click on save.
+3. Choose the parent ad unit as `Top Level`, enter the details and save.
 
 
 
@@ -211,7 +211,7 @@ ad-units are a part of the Inventory section of the Ad Manager.
 ## **How to create an order for an ad-unit?**
 
 
-1. Orders are a part of the delivery section of the Ad manager.
+1. Orders are a part of the delivery section of the ad manager.
 2. Click on the delivery dropdown and click on orders
 3. Click on `New order`, enter the details and click on `Save`.
 4. Once saved, the line item needs to be added to the created order. 
