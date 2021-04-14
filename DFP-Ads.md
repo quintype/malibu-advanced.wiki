@@ -216,11 +216,18 @@ ad-units are a part of the inventory section of the Ad Manager.
 4. Once saved, the line item needs to be added to the created order. 
 
 
-<img width="869" alt="Screenshot 2021-04-12 at 12 11 55 PM" src="https://user-images.githubusercontent.com/15703500/114351460-475bfb00-9b88-11eb-9c32-2708d51987ad.png">
+![screenshot3](https://user-images.githubusercontent.com/15703500/114692701-7912c480-9d36-11eb-9c19-fbfdcf35b9ce.jpg)
 
 
 
-<img width="782" alt="Screenshot 2021-04-12 at 12 12 40 PM" src="https://user-images.githubusercontent.com/15703500/114351539-62c70600-9b88-11eb-9209-34a2fd152bf8.png">
+
+
+![screenshot4](https://user-images.githubusercontent.com/15703500/114693297-14a43500-9d37-11eb-84d2-bfbd9559c957.jpg)
+
+
+
+
+
 
 
 --------------------------------------------------------------------------------------------------------------------------------------------
@@ -236,15 +243,6 @@ ad-units are a part of the inventory section of the Ad Manager.
 
 
 
-
-<img width="786" alt="Screenshot 2021-04-12 at 12 22 42 PM" src="https://user-images.githubusercontent.com/15703500/114352693-c998ef00-9b89-11eb-969a-23963a6da8b2.png">
-
-
-
-
-
-
-<img width="615" alt="Screenshot 2021-04-12 at 12 31 59 PM" src="https://user-images.githubusercontent.com/15703500/114353815-15986380-9b8b-11eb-8c28-43ebcdd396ce.png">
 
 
 
@@ -270,21 +268,9 @@ ad-units are a part of the inventory section of the Ad Manager.
 
 
 
-<img width="1232" alt="Screenshot 2021-04-12 at 12 41 31 PM" src="https://user-images.githubusercontent.com/15703500/114354854-6b214000-9b8c-11eb-9680-8ba8e1dfaaa3.png">
 
 
 
-
-<img width="1212" alt="Screenshot 2021-04-12 at 12 48 38 PM" src="https://user-images.githubusercontent.com/15703500/114355695-690bb100-9b8d-11eb-825c-56df21328f55.png">
-
-
-
-
-<img width="1440" alt="Screenshot 2021-04-12 at 12 51 31 PM" src="https://user-images.githubusercontent.com/15703500/114356073-d0296580-9b8d-11eb-84a4-c04c1af1c798.png">
-
-
-
-<img width="1440" alt="Screenshot 2021-04-12 at 12 53 49 PM" src="https://user-images.githubusercontent.com/15703500/114356368-226a8680-9b8e-11eb-92f4-9dc1a53a1715.png">
 
 
 --------------------------------------------------------------------------------------------------------------------------------------------
