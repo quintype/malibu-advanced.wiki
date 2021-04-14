@@ -295,7 +295,7 @@ The ads start to render once the status of the line items become `Delivering`.
 
 
 The rendering of ads can be verified from the URL shown below.
-**URL** https://pubads.g.doubleclick.net/gampad/adx?iu=/`{ad-manager-id}`/`{ad-unit-name}`&sz=`{creative-size}`&c=213123123&m=text/html&cust_params=`{custom-target}`%3D`{custom-target-type}`
+https://pubads.g.doubleclick.net/gampad/adx?iu=/`{ad-manager-id}`/`{ad-unit-name}`&sz=`{creative-size}`&c=213123123&m=text/html&cust_params=`{custom-target}`%3D`{custom-target-type}`
 
 
 
