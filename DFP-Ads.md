@@ -220,7 +220,8 @@ ad-units are a part of the inventory section of the Ad Manager.
 3. Click on `New order`, enter the details and click on `Save`.    
    
 
-![screenshot10](https://user-images.githubusercontent.com/15703500/114824997-48d52f80-9de3-11eb-98c0-08fc3252af85.jpg).   
+![screenshot18](https://user-images.githubusercontent.com/15703500/114842706-bccd0300-9df6-11eb-84c4-988bc0fb2b08.jpg)
+
 
 
 4. Once saved, the line item needs to be added to the created order.   
