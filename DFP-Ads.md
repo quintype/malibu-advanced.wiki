@@ -318,7 +318,7 @@ The ads start to render once the status of the line items become `Delivering`.
 
 The rendering of ads can be verified from the URL.
 
-https://pubads.g.doubleclick.net/gampad/adx?iu=/`{ad-manager-id}`/`{ad-unit-name}`&sz=`{creative-size}`&c=213123123&m=text/html&cust_params=`{custom-target}`%3D`{custom-target-type}`
+`https://pubads.g.doubleclick.net/gampad/adx?iu=/{ad-manager-id}/{ad-unit-name}&sz={creative-size}&c=213123123&m=text/html&cust_params={custom-target}%3D{custom-target-type}`
 
 
 | Parametres    | Description                                                   |
@@ -326,14 +326,14 @@ https://pubads.g.doubleclick.net/gampad/adx?iu=/`{ad-manager-id}`/`{ad-unit-name
 | ad-manager-id | The account ID of the ad manager.                             |
 | ad-unit-name  | The ad-unit.                                                  |
 | creative-size | the size of the creative to be displayed.Ex: 728x90, 320x50    |
-| c   | this is the part of the URL which shows the custom targeting. |
-| m  | this is the part of the URL which shows the custom targeting. |
+| c   |  |
+| m  | |
 
 
 
 There could be other targeting parameters as well. The URL needs to be appended with `&` other targeting parameters that can be added.
 
-Ex: https://pubads.g.doubleclick.net/gampad/adx?iu=/`{ad-manager-id}`/`{ad-unit-name}`&sz=`{creative-size}`&c=213123123&m=text/html&cust_params=`{custom-target}`%3D`{custom-target-type}`&`{custom-target}`%3D`{custom-target-type}`
+Ex: `https://pubads.g.doubleclick.net/gampad/adx?iu=/{ad-manager-id}/{ad-unit-name}&sz={creative-size}&c=213123123&m=text/html&cust_params={custom-target}%3D{custom-target-type}&{custom-target}%3D{custom-target-type}`
 
 
 
