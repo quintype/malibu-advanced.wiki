@@ -285,27 +285,29 @@ ad-units are a part of the inventory section of the Ad Manager.
 ## **How to add creatives to the line items?**
 
 
-1. Click on `Manage Creatives` on the right-hand corner.
-2. Click on `Add Creatives` or `Bulk Upload Creatives` and choose the appropriate creatives of the respective sizes.
-3. Once the creatives are uploaded, click on continue.
-4. Set the destination URL.
-5. Click on `Done` and save.
-6. The order needs to be approved.
-7. Click on the created order, select the line item and click on `Approve`.
+1. Click on `Manage Creatives` on the right-hand corner.  
+
+![screenshot14](https://user-images.githubusercontent.com/15703500/114827997-fd248500-9de6-11eb-8044-bf4f5d04e6c2.jpg).  
 
 
+2. Click on `Add Creatives` or `Bulk Upload Creatives` and choose the appropriate creatives of the respective sizes.   
+ 
+![screenshot15](https://user-images.githubusercontent.com/15703500/114828469-90f65100-9de7-11eb-92a8-313afb88711c.jpg).   
 
 
+3. Once the creatives are uploaded, click on continue.  
 
+4. Set the destination URL.  
 
+![screenshot16](https://user-images.githubusercontent.com/15703500/114828908-1548d400-9de8-11eb-9b80-02c2543b0b0c.jpg).  
 
+5. Click on `Done` and save.  
 
+6. The order needs to be approved.  
 
+7. Click on the created order, select the line item and click on `Approve`.  
 
-
-
-
-
+![screenshot17](https://user-images.githubusercontent.com/15703500/114829492-c51e4180-9de8-11eb-96f5-1ee72f718943.jpg).  
 
 
 --------------------------------------------------------------------------------------------------------------------------------------------
@@ -324,7 +326,8 @@ https://pubads.g.doubleclick.net/gampad/adx?iu=/`{ad-manager-id}`/`{ad-unit-name
 | ad-manager-id | The account ID of the ad manager.                             |
 | ad-unit-name  | The ad-unit.                                                  |
 | creative-size | the size of the creative to be displayed.Ex: 728x90, 320x50    |
-| cust_params   | this is the part of the URL which shows the custom targeting. |
+| c   | this is the part of the URL which shows the custom targeting. |
+| m  | this is the part of the URL which shows the custom targeting. |
 
 
 
