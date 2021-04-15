@@ -195,6 +195,7 @@ An ad-unit is just a space that doesn't start to serve immediately after it's cr
 ad-units are a part of the inventory section of the Ad Manager. 
 1. Click on the dropdown for inventory and click on Ad units.
 2. Click on the new ad unit.
+
 ![screenshot2](https://user-images.githubusercontent.com/15703500/114691868-bcb8fe80-9d35-11eb-9c43-3b4fd687e63f.jpg)
 
 3. Choose the parent ad unit as `Top Level`, enter the details and save.
