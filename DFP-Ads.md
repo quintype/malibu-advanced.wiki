@@ -344,9 +344,12 @@ There could be other targeting parameters as well. The URL needs to be appended 
 Ex: `https://pubads.g.doubleclick.net/gampad/adx?iu=/{ad-manager-id}/{ad-unit-name}&sz={creative-size}&c=213123123&m=text/html&cust_params={custom-target}%3D{custom-target-type}&{custom-target}%3D{custom-target-type}`
 
 
-More documentation on the URL.
-https://support.google.com/admanager/answer/2623168?hl=en#optional-parameters
-https://support.google.com/admanager/answer/2623168?hl=en#required-parameters
+More documentation on the URL.   
+
+https://support.google.com/admanager/answer/2623168?hl=en#optional-parameters.  
+
+https://support.google.com/admanager/answer/2623168?hl=en#required-parameters.  
+
 
 
 
