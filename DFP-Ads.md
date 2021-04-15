@@ -196,7 +196,8 @@ ad-units are a part of the inventory section of the Ad Manager.
 1. Click on the dropdown for inventory and click on Ad units.
 2. Click on the new ad unit.  
 
-![screenshot2](https://user-images.githubusercontent.com/15703500/114691868-bcb8fe80-9d35-11eb-9c43-3b4fd687e63f.jpg). 
+![screenshot2](https://user-images.githubusercontent.com/15703500/114691868-bcb8fe80-9d35-11eb-9c43-3b4fd687e63f.jpg).  
+
 
 3. Choose the parent ad unit as `Top Level`, enter the details and save.
 
@@ -210,16 +211,20 @@ ad-units are a part of the inventory section of the Ad Manager.
 ## **How to create an order for an ad-unit?**
 
 
-1. Orders are a part of the delivery section of the ad manager.
+1. Orders are a part of the delivery section of the ad manager.  
+
 2. Click on the delivery dropdown and click on orders.   
 
 ![screenshot9](https://user-images.githubusercontent.com/15703500/114824331-5c33cb00-9de2-11eb-90bd-fdaf6bed075b.jpg). 
 
-3. Click on `New order`, enter the details and click on `Save`.      
+3. Click on `New order`, enter the details and click on `Save`.    
+   
 
-![screenshot10](https://user-images.githubusercontent.com/15703500/114824997-48d52f80-9de3-11eb-98c0-08fc3252af85.jpg).  
+![screenshot10](https://user-images.githubusercontent.com/15703500/114824997-48d52f80-9de3-11eb-98c0-08fc3252af85.jpg).   
 
-4. Once saved, the line item needs to be added to the created order. 
+
+4. Once saved, the line item needs to be added to the created order.   
+
 
 
 
@@ -240,6 +245,7 @@ ad-units are a part of the inventory section of the Ad Manager.
 
 ![screenshot11](https://user-images.githubusercontent.com/15703500/114825683-28f23b80-9de4-11eb-86c3-6ffbca1cb2e2.jpg).  
 
+
 2. Click on `Select Display Ad` and enter the details.   
 
 
@@ -247,6 +253,7 @@ ad-units are a part of the inventory section of the Ad Manager.
 
 
 3. Scroll down to the targeting part and choose the ad-unit that needs to be targeted from the inventory, add any custom targeting if any, and click on `Save`.   
+
 
 ![screenshot13](https://user-images.githubusercontent.com/15703500/114826393-16c4cd00-9de5-11eb-8960-2e846df817ec.jpg).  
 
