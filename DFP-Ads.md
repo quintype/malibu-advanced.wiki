@@ -328,7 +328,8 @@ The rendering of ads can be verified from the URL.
 | creative-size | the size of the creative to be displayed.Ex: 728x90, 320x50    |
 | c   |  |
 | m  | |
-
+| custom-target | the target. Ex:pageType, sectionSlug etc.   |
+| custom-target-type | the targeted page. Ex: home-page, section-page, {section-slug} etc   |
 
 
 There could be other targeting parameters as well. The URL needs to be appended with `&` other targeting parameters that can be added.
