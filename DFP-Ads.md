@@ -215,13 +215,7 @@ ad-units are a part of the inventory section of the Ad Manager.
 4. Once saved, the line item needs to be added to the created order. 
 
 
-![screenshot3](https://user-images.githubusercontent.com/15703500/114692701-7912c480-9d36-11eb-9c19-fbfdcf35b9ce.jpg)
 
-
-
-
-
-![screenshot4](https://user-images.githubusercontent.com/15703500/114693297-14a43500-9d37-11eb-84d2-bfbd9559c957.jpg)
 
 
 
@@ -240,21 +234,6 @@ ad-units are a part of the inventory section of the Ad Manager.
 3. Scroll down to the targeting part and choose the ad-unit that needs to be targeted from the inventory, add any custom targeting if any, and click on `Save`.
 4. Once Saved after entering all the details, creatives need to be added.
 
-![screenshot5](https://user-images.githubusercontent.com/15703500/114744508-65ce1c00-9d6b-11eb-9871-5b4df6420e92.jpg)
-
-
-
-Clicking on `New Line Item` would show up the ad type window as shown in the screenshot below
-
-
-
-
-![screenshot6](https://user-images.githubusercontent.com/15703500/114744605-7ed6cd00-9d6b-11eb-9c4f-5e032ed3b2dd.jpg)
-
-
-
-
-Click on `Select Display Ad` and enter the details in the form as shown in the screenshot below
 
 
 
@@ -262,7 +241,21 @@ Click on `Select Display Ad` and enter the details in the form as shown in the s
 
 
 
-![screenshot7](https://user-images.githubusercontent.com/15703500/114745391-3a97fc80-9d6c-11eb-872a-8775d5635290.jpg)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -282,33 +275,17 @@ Click on `Select Display Ad` and enter the details in the form as shown in the s
 7. Click on the created order, select the line item and click on `Approve`.
 
 
-<img width="1200" alt="Screenshot 2021-04-14 at 10 03 43 PM" src="https://user-images.githubusercontent.com/15703500/114746364-4932e380-9d6d-11eb-8e84-5898757705b5.png">
-
-
-
-Clicking on `Manage Creatives` would show up the add creatives window as shown in the screenshot below
 
 
 
 
 
 
-<img width="893" alt="Screenshot 2021-04-14 at 10 05 40 PM" src="https://user-images.githubusercontent.com/15703500/114746591-8eefac00-9d6d-11eb-8983-2973f7ed3054.png">
 
 
 
 
 
-Set the `Destination URL` as shown in the screenshot below.
-
-
-
-<img width="627" alt="Screenshot 2021-04-14 at 10 11 02 PM" src="https://user-images.githubusercontent.com/15703500/114747290-4edcf900-9d6e-11eb-8763-b9ad28db1cea.png">
-
-
-Once the destination URL is set, the order needs to be approved as shown in the screenshot below.
-
-![screenshot8](https://user-images.githubusercontent.com/15703500/114819167-aa44d080-9dda-11eb-829e-bedb6e6d6b83.jpg)
 
 
 
