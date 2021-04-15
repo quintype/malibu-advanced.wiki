@@ -257,7 +257,8 @@ ad-units are a part of the inventory section of the Ad Manager.
 3. Scroll down to the targeting part and choose the ad-unit that needs to be targeted from the inventory, add any custom targeting if any, and click on `Save`.   
 
 
-![screenshot13](https://user-images.githubusercontent.com/15703500/114826393-16c4cd00-9de5-11eb-8960-2e846df817ec.jpg).  
+![screenshot20](https://user-images.githubusercontent.com/15703500/114843681-b12e0c00-9df7-11eb-86b2-39d4404025ef.jpg).  
+
 
 
 4. Once Saved after entering all the details, creatives need to be added.
