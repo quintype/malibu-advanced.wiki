@@ -244,12 +244,17 @@ ad-units are a part of the inventory section of the Ad Manager.
 
 
 
+Clicking on `New Line Item` would show up the ad type window as shown in the screenshot below
+
+
+
+
 ![screenshot6](https://user-images.githubusercontent.com/15703500/114744605-7ed6cd00-9d6b-11eb-9c4f-5e032ed3b2dd.jpg)
 
 
 
 
-
+Click on `Select Display Ad` and enter the details in the form as shown in the screenshot below
 
 
 
