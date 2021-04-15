@@ -306,6 +306,8 @@ Set the `Destination URL` as shown in the screenshot below.
 <img width="627" alt="Screenshot 2021-04-14 at 10 11 02 PM" src="https://user-images.githubusercontent.com/15703500/114747290-4edcf900-9d6e-11eb-8763-b9ad28db1cea.png">
 
 
+Once the destination URL is set, the order needs to be approved as shown in the screenshot below.
+
 
 
 
