@@ -1,6 +1,4 @@
-## How to Enable?
-There is a toggle for enabling ads in BlackKnight. 
-### Steps to enable the toggle: 
+### Steps to enable the ad: 
 1. Open BlackKnight. 
 2. Click on the config files and check for the `/app/config/ads.yml` file. If the file is not present add the file.
 3. Add the following key and respective values.
@@ -89,7 +87,7 @@ The values for the above parameters `fetch_margin_percent`, `render_margin_perce
 
 Key-values can be used to target ads more granularly than ad units. 
 
-For each ad request, you may pass one or more keys, each with one or more associated values. These key-values will be evaluated against targeting options configured at the line item-level in Ad Manager. For example, if you pass a custom key-value of pageType="home-page", line items targeted to the pageType, `home-page` will be eligible to serve.
+For each ad request, you may pass one or more keys, each with one or more associated values. These key-values will be evaluated against targeting options configured at the line item-level in Ad Manager. For example, if you pass a custom key-value of `pageType="home-page"`, line items targeted to the pageType, `home-page` will be eligible to serve.
 
 ### Sample code -
 ```
