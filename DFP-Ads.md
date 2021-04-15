@@ -250,7 +250,8 @@ ad-units are a part of the inventory section of the Ad Manager.
 2. Click on `Select Display Ad` and enter the details.   
 
 
-![screenshot12](https://user-images.githubusercontent.com/15703500/114825983-8090a700-9de4-11eb-9fff-a288a1540709.jpg).  
+![screenshot19](https://user-images.githubusercontent.com/15703500/114843293-4a105780-9df7-11eb-8214-4a28ec140056.jpg).  
+
 
 
 3. Scroll down to the targeting part and choose the ad-unit that needs to be targeted from the inventory, add any custom targeting if any, and click on `Save`.   
