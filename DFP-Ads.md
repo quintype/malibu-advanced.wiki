@@ -317,7 +317,9 @@ ad-units are a part of the inventory section of the Ad Manager.
 
 7. Click on the created order, select the line item and click on `Approve`.  
 
-![screenshot17](https://user-images.githubusercontent.com/15703500/114829492-c51e4180-9de8-11eb-96f5-1ee72f718943.jpg).  
+![screenshot23](https://user-images.githubusercontent.com/15703500/114852111-1be34580-9e00-11eb-942e-aa798ebd7775.jpeg). 
+
+ 
 
 
 --------------------------------------------------------------------------------------------------------------------------------------------
