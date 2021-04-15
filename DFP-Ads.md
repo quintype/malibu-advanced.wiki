@@ -308,6 +308,7 @@ Set the `Destination URL` as shown in the screenshot below.
 
 Once the destination URL is set, the order needs to be approved as shown in the screenshot below.
 
+![screenshot8](https://user-images.githubusercontent.com/15703500/114819167-aa44d080-9dda-11eb-829e-bedb6e6d6b83.jpg)
 
 
 
