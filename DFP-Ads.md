@@ -276,7 +276,7 @@ Click on `Select Display Ad` and enter the details in the form as shown in the s
 1. Click on `Manage Creatives` on the right-hand corner.
 2. Click on `Add Creatives` or `Bulk Upload Creatives` and choose the appropriate creatives of the respective sizes.
 3. Once the creatives are uploaded, click on continue.
-4. Set the destination URL from `Bulk Edit`.
+4. Set the destination URL.
 5. Click on `Done` and save.
 6. The order needs to be approved.
 7. Click on the created order, select the line item and click on `Approve`.
@@ -285,7 +285,22 @@ Click on `Select Display Ad` and enter the details in the form as shown in the s
 <img width="1200" alt="Screenshot 2021-04-14 at 10 03 43 PM" src="https://user-images.githubusercontent.com/15703500/114746364-4932e380-9d6d-11eb-8e84-5898757705b5.png">
 
 
+
+Clicking on `Manage Creatives` would show up the add creatives window as shown in the screenshot below
+
+
+
+
+
+
 <img width="893" alt="Screenshot 2021-04-14 at 10 05 40 PM" src="https://user-images.githubusercontent.com/15703500/114746591-8eefac00-9d6d-11eb-8983-2973f7ed3054.png">
+
+
+
+
+
+Set the `Destination URL` as shown in the screenshot below.
+
 
 
 <img width="627" alt="Screenshot 2021-04-14 at 10 11 02 PM" src="https://user-images.githubusercontent.com/15703500/114747290-4edcf900-9d6e-11eb-8763-b9ad28db1cea.png">
