@@ -250,7 +250,7 @@ ad-units are a part of the inventory section of the Ad Manager.
 2. Click on `Select Display Ad` and enter the details.   
 
 
-![screenshot21](https://user-images.githubusercontent.com/15703500/114845756-a5dbe000-9df9-11eb-83f0-b9190044a030.jpg). 
+![screenshot22](https://user-images.githubusercontent.com/15703500/114846129-00753c00-9dfa-11eb-90a6-a5a98018077e.jpg). 
 
 
 
