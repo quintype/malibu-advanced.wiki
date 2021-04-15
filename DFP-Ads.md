@@ -297,7 +297,7 @@ ad-units are a part of the inventory section of the Ad Manager.
 
 1. Click on `Manage Creatives` on the right-hand corner.  
 
-![screenshot14](https://user-images.githubusercontent.com/15703500/114827997-fd248500-9de6-11eb-8044-bf4f5d04e6c2.jpg).  
+![screenshot21](https://user-images.githubusercontent.com/15703500/114844634-9ad48000-9df8-11eb-8afc-24c16d452ab3.jpg). 
 
 
 2. Click on `Add Creatives` or `Bulk Upload Creatives` and choose the appropriate creatives of the respective sizes.   
