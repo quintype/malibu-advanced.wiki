@@ -29,6 +29,7 @@ collection-layouts:
 - In your app, create wrapper components around arrow rows
 - Add these wrapper components to `app/isomorphic/components/collection-templates/index.js`, just like non-arrow templates
 - After this step, you should be able to see the arrow rows in the frontend
+- Some Arrow rows display collection of collections. Please make sure a proper depth is set in the appropriate load-data function
 - For better performance, it is recommended to inline the arrow styles. Follow the guide below
 
 #### Improving performance of arrow rows
