@@ -19,7 +19,7 @@ collection-layouts:
     options: []
 ```
 
-- These templates should show in Bold > Collections > manage as a dropdown
+- These templates should show in Bold > `Collections` > `manage` as a dropdown
 
 - Try selecting a template here and publish. You should be able to see that template in the API response of `api/v1/collections/<collection-name>` under `items` > `associated-metadata` > `layout`
 
@@ -30,7 +30,7 @@ collection-layouts:
 - Add these wrapper components to `app/isomorphic/components/collection-templates/index.js`, just like non-arrow templates
 - After this step, you should be able to see the arrow rows in the frontend
 - Some Arrow rows display collection of collections. Please make sure a proper depth is set in the appropriate load-data function
-- For better performance, it is recommended to inline the arrow styles. Follow the guide below
+- For better performance, it is recommended to inline the styles of the first row, so that server-side will work properly. Follow the guide below
 
 #### Improving performance of arrow rows
 
