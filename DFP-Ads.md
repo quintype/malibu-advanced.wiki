@@ -48,8 +48,8 @@ Key | Type | Description
 dfp_ads | object | Contain keys related to ads
 enable_ads | boolean | Toggle for enabling ads on the site
 load_ads_synchronously  | boolean | Toggle for loading ads synchronously or asynchronously on the site 
-delay_ad_script: 5.0 | number | Delays the ads script to reduce the impact of third party code which affects the page speed score. 
-delay_ad_load: 5.0 | number |  Delays the DfpSlot
+delay_ad_script | number | Delays the ads script to reduce the impact of third party code which affects the page speed score. 
+delay_ad_load| number |  Delays the DfpSlot
 enable_lazy_load_ads | boolean | Toggle for enabling lazy loading the ads on the site
 fetch_margin_percent | number | It fetches slots within specified viewports
 render_margin_percent | number |  It renders slots within specified viewports
