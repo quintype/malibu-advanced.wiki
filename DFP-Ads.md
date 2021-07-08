@@ -12,10 +12,12 @@ dfp_ads:
   fetch_margin_percent: 0
   render_margin_percent: 0
   mobile_scaling: 0
-network_id: "<-dfp network id->"
+  delay_ad_script: 5.0
+  delay_ad_load: 5.0
+network_id: "5463099287"
 slots:
   top_ad:
-    ad_unit: "/<-dfp network id->/<-inventory name->"
+    ad_unit: "/5463099287/BannerAd"
     sizes: [[728, 90], [320, 50]]
     view_port_size_mapping:
       - viewport: [728, 0]
@@ -23,7 +25,7 @@ slots:
       - viewport: [0, 0]
         sizes: [[320, 50]]
   listing_page_ads:
-    ad_unit: "/<-dfp network id->/<-inventory name->"
+    ad_unit: "/5463099287/ListingPageAd"
     sizes: [[728, 90], [300, 250]]
     view_port_size_mapping:
       - viewport: [728, 0]
@@ -31,13 +33,14 @@ slots:
       - viewport: [0, 0]
         sizes: [[300, 250]]
   story_page_ads:
-    ad_unit: "/<-dfp network id->/<-inventory name->"
+    ad_unit: "/5463099287/ScrollAdUnit"
     sizes: [[728, 90], [300, 250]]
     view_port_size_mapping:
       - viewport: [728, 0]
         sizes: [[728, 90]]
       - viewport: [0, 0]
         sizes: [[300, 250]]
+
 ```
 
 Key | Type | Description
@@ -45,6 +48,8 @@ Key | Type | Description
 dfp_ads | object | Contain keys related to ads
 enable_ads | boolean | Toggle for enabling ads on the site
 load_ads_synchronously  | boolean | Toggle for loading ads synchronously or asynchronously on the site 
+delay_ad_script: 5.0 | number | Delays the ads script to reduce the impact of third party code which affects the page speed score. 
+delay_ad_load: 5.0 | number |  Delays the DfpSlot
 enable_lazy_load_ads | boolean | Toggle for enabling lazy loading the ads on the site
 fetch_margin_percent | number | It fetches slots within specified viewports
 render_margin_percent | number |  It renders slots within specified viewports
