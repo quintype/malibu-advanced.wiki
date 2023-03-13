@@ -11,8 +11,7 @@ export const imageTagGenerator = () => {
   return (seoConfig, config, pageType, data, { url = {} }) => {
     const publisherConfig = getPublisherAttributes(config);
     const imageCdnUrl = publisherConfig.cdn_image;
-    const isWatermarkDisabled = get(data, ["data", "story", "metadata", "watermark-image", "disabled"], false);
-
+    
     let imageTags = ImageTags(seoConfig, config, pageType, data, { url });
 
     if (pageType === "story-page") {
@@ -61,7 +60,7 @@ export const imageTagGenerator = () => {
         };
 
         const imageContentParamsObjUpdated =
-          !isWatermarkDisabled && pickImageFromStory() && pickImageFromStory().path
+          pickImageFromStory() && pickImageFromStory().path
             ? { ...imageContentParamsObj }
             : { ...imageContentParamsObj };
         return `https://${imageCdnUrl}/${pickImageFromStory().path(imageRatio, imageContentParamsObjUpdated)}`;
