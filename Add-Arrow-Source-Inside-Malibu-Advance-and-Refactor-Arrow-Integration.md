@@ -1,10 +1,12 @@
-1. Add Arrow Source[Add Arrow Source](Pull latest arrow source into Malibu Adv Repository)
+Arrow Integration ( new ) Document includes following steps
+
+1. Adding Arrow Source code 
    
-2. Import the Arrow Component[Import the Arrow Component](Steps to add a new Arrow component to your app) 
+2. Import the Arrow Component 
 
-3. Render the comp[Render The Component](Server-side rendering The Component )onent
+3. Render the Component Server side
 
-4. Critical Css[Inject Css](Inject the arrowCSS to head)
+4. Critical Css 
 
 #### Pull latest arrow source into Malibu Adv Repository
 Until now, MalibuAdv was integrated with our internal design library called Arrow as a **package**(ie add @quintype/Arrow entry in package.json ) which gives the look and feel of a fully functional website. Now In order to improve the performance we moved the Arrow source code inside the MalibuAdv app itself.
