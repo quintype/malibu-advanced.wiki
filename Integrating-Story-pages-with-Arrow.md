@@ -1,8 +1,9 @@
 Story templates are now integrated with Arrow Styles:
 
  * Once the story is fetched, based  on story-template we can switch to the Text / Video / Photo / Listicle / Blog template. 
-* We can also pass  common Template Configuration (like: related stories, slots, publisher details and other props) for all Story Templates in 
-  Wrapper component itself or we can pass different configuration inside the individual Text / Photo / ... component(s).  
+### StoryWrapper component 
+
+ Passing common Template Configuration (like: related stories, slots, publisher details and other props) for all Story Templates in  Wrapper component itself .  
 
   Please check the following snippet 
  
@@ -95,4 +96,32 @@ export const loadRelatedStories = async (story, config) => {
     .json((relatedStories) => relatedStories["related-stories"]);
   return response;
 };
+```
+
+#### We can override the configuration inside the individual Text / Photo / ... component(s)
+Please check the snippet below.
+
+```
+import React from "react";
+import TextStoryTemplate from "../../../arrow/components/Rows/StoryTemplates/TextStoryTemplates";
+
+const TextStory = ({ story, config, adWidget, adPlaceholder }) => {
+   const templateSpecific = {
+    templateType: "headline-overlay-priority",
+    showSection: false,
+  };
+  return (
+    <TextStoryTemplate
+      story={story}
+      config={{ ...config, ...templateSpecific }}
+      adComponent={adWidget}
+      widgetComp={adWidget}
+      firstChild={adPlaceholder}
+      secondChild={adPlaceholder}
+    />
+  );
+};
+
+
+export default TextStory;
 ```
