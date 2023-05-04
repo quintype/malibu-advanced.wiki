@@ -31,7 +31,7 @@ Refactor the imports  of the Arrow Components from app > isomorphic > arrow inst
 
 ![arrow-source-directory-structure](https://user-images.githubusercontent.com/104062026/235873537-e1f7209f-9212-4b7e-a53f-9a3c04e64b81.png)
 
-
+* The Higher-order component is there to make the component more configurable.
 * The above component should be made available in the BOLD CMS to be applied to a collection.
 * If the black-knight is not having a `template-options.yml`, please add the file with `path` as `/app/config/template-options.yml` and value as shown below:
 
