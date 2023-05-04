@@ -1,4 +1,4 @@
-Arrow Integration ( new ) Document includes following steps
+Arrow Integration (with source) includes following steps
 
 1. Adding Arrow Source code 
    
@@ -6,10 +6,10 @@ Arrow Integration ( new ) Document includes following steps
 
 3. Render the Component Server side
 
-4. Critical Css 
+4. Injecting the arrowCSS 
 
 #### Pull latest arrow source into Malibu Adv Repository
-Until now, MalibuAdv was integrated with our internal design library called Arrow as a **package**(ie add @quintype/Arrow entry in package.json ) which gives the look and feel of a fully functional website. Now In order to improve the performance we moved the Arrow source code inside the MalibuAdv app itself.
+Until now, MalibuAdv was integrated with our internal design library called _Arrow_ as a **package**(ie by adding @quintype/Arrow entry in package.json ) which gives the look and feel of a fully functional website. Now In order to improve the performance we moved the Arrow source code inside the MalibuAdv app itself.
 
 We need to copy the contents of **Quintype-Node-Arrow > src** folder into **Malibu-Advanced > app > isomorphic > arrow** folder.
 If you are cloning MalibuAdv after Nov 2022, then there is no need  of  **@quintype/Arrow** entry in package.json,  as it will be part of  MalibuAdv repository itself.
@@ -31,7 +31,7 @@ Refactor the imports  of the Arrow Components from app > isomorphic > arrow inst
 
 ![arrow-source-directory-structure](https://user-images.githubusercontent.com/104062026/235873537-e1f7209f-9212-4b7e-a53f-9a3c04e64b81.png)
 
-* The Higher-order component is there to make the component more configurable.
+
 * The above component should be made available in the BOLD CMS to be applied to a collection.
 * If the black-knight is not having a `template-options.yml`, please add the file with `path` as `/app/config/template-options.yml` and value as shown below:
 
