@@ -1,9 +1,10 @@
 Story templates are now integrated with Arrow Styles:
 
- * Once the story is fetched, based  on story-template we can switch to the Text / Video / Photo / Listicle / Blog template. 
-### StoryWrapper component 
 
- Passing common Template Configuration (like: related stories, slots, publisher details and other props) for all Story Templates in  Wrapper component itself .  
+### StoryWrapper component 
+* Once the story is fetched, based  on story-template we can switch to the Text / Video / Photo / Listicle / Blog template. 
+* Passing common Template Configuration (like: related stories, slots, publisher details and other props) for all Story Templates in  
+      Wrapper component itself .  
 
   Please check the following snippet 
  
@@ -80,7 +81,7 @@ Story templates are now integrated with Arrow Styles:
     ....
    export default React.memo(StoryWrapper);
 ```
-* Add the loadRelatedStories function under **utils** folder
+* Add the loadRelatedStories function under **app > api > utils**
 
 ```
 export const loadRelatedStories = async (story, config) => {
