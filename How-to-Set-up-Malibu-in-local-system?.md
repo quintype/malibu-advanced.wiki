@@ -1,3 +1,5 @@
+It is already mentioned in the read me file of the repository. Adding here, separately. 
+
 ## Running on Mac
 Remember to read [this](https://developers.quintype.com/malibu/tutorial/getting-started) before going through this docs. Make sure you have all the pre-requisites mentioned.
 1. Clone the repository in your desired directory. with this command git@github.com:quintype/malibu-advanced.git
